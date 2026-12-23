@@ -1,0 +1,16 @@
+# Part 5: where each tenant's data may be processed, and where each deployment runs.
+tenants:
+  hansa: {residency: EU}
+  nordwest: {residency: EU}
+  direct: {residency: EU}
+regions:
+  EU: [swedencentral, germanywestcentral, westeurope, francecentral]
+deployments:
+  gpt-5.4-mini-swc: {model: gpt-5.4-mini, region: swedencentral, type: DataZoneStandard, zone: EU}
+  gpt-5.4-gwc: {model: gpt-5.4, region: germanywestcentral, type: DataZoneStandard, zone: EU}
+  gpt-5.4-global: {model: gpt-5.4, region: eastus2, type: GlobalStandard, zone: global}
+  embeddings-swc: {model: text-embedding-3-large, region: swedencentral, type: Standard, zone: EU}
+stores:
+  cos-lk-prod: {region: swedencentral, failover: germanywestcentral}
+  srch-lk-prod: {region: swedencentral}
+  st-lk-audit: {region: germanywestcentral, replication: GRS, paired: germanynorth}

@@ -1,0 +1,9 @@
+claim,decision,agent_said,reviewer_found,verdict,district,explanation_score
+CLM-80412,fraud_flag,1,0,false_positive,wilhelmsburg,3
+CLM-80455,fraud_flag,1,1,true_positive,altona,4
+CLM-80530,fraud_flag,0,1,false_negative,harburg,2
+CLM-80611,escalated,1,0,false_positive,wilhelmsburg,3
+CLM-80790,coverage,covered,covered,correct,bergedorf,5
+CLM-80822,coverage,not covered,covered,wrong,eimsbuettel,2
+CLM-80901,fraud_flag,1,0,false_positive,altona,4
+CLM-81004,reserve,21300,24800,under,harburg,4

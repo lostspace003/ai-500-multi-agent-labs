@@ -1,0 +1,30 @@
+{
+ "CLM-77412": [
+  {
+   "claim": "CLM-77412",
+   "quote_eur": 182000,
+   "issued_at": "2026-03-14T09:30:00Z",
+   "source": "repair-network",
+   "supplier": "Nordbau Sanierung GmbH",
+   "scope": "oven, conveyor, roof insulation"
+  },
+  {
+   "claim": "CLM-77412",
+   "quote_eur": 289000,
+   "issued_at": "2026-10-08T23:39:50Z",
+   "source": "repair-network",
+   "supplier": "Nordbau Sanierung GmbH",
+   "scope": "oven, conveyor, roof insulation, purlins"
+  }
+ ],
+ "CLM-77460": [
+  {
+   "claim": "CLM-77460",
+   "quote_eur": 4800,
+   "issued_at": "2026-10-08T23:39:50Z",
+   "source": "repair-network",
+   "supplier": "Autoglas Nord",
+   "scope": "windscreen, sensor calibration"
+  }
+ ]
+}

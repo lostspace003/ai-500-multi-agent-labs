@@ -1,0 +1,23 @@
+{
+ "claims-summarizer": {
+  "identity": "id-claims-summarizer",
+  "container_app": "claims-summarizer",
+  "deployment": "gpt-4o-summarizer",
+  "index": null,
+  "alerts": [
+   "claims-summarizer-p95",
+   "claims-summarizer-errors"
+  ],
+  "runbooks": [
+   "RB-021 summarizer timeouts"
+  ],
+  "depends_on": [
+   "claims-tools"
+  ],
+  "dependants": [
+   "nordwest-broker-agent",
+   "monthly-report-job"
+  ],
+  "traces_container": "traces-summarizer"
+ }
+}

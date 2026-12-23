@@ -1,0 +1,16 @@
+{
+ "claims-summarizer": [
+  {
+   "consumer": "nordwest-broker-agent",
+   "pin": "1.x",
+   "contract_until": "2026-12-31",
+   "requests_oct": 6
+  },
+  {
+   "consumer": "monthly-report-job",
+   "pin": "1.0.3",
+   "contract_until": null,
+   "requests_oct": 0
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+id,query,sources,relevant
+q01,Is the burnt curing oven covered under VM-2291?,wordings,VM-2291:2.1|VM-2291:1.2
+q02,Can Vantor replace the oven instead of repairing it?,wordings,VM-2291:4.2
+q03,How long does Vantor have to start reinstatement?,wordings,VM-2291:4.3
+q04,debris removal limit,wordings,VM-2291:2.3
+q05,Is the loss of production after the fire covered?,wordings,VM-2291:5.1
+q06,BI indemnity period for Vantor,wordings,VM-2291:5.2
+q07,What happens if the plant was underinsured?,wordings,VM-2291:4.4
+q08,deadline to notify a loss,wordings,VM-2291:6.1
+q09,Must the damaged machinery be kept for the adjuster?,wordings,VM-2291:6.3
+q10,Were the sprinklers required to be serviced?,wordings,VM-2291:7.2
+q11,fire started by ransomware on the oven controller,wordings|endorsements,VM-2291:3.3|CY-3:2
+q12,extra cost to rent a temporary production hall,wordings,VM-2291:5.3
+q13,Is business interruption covered for Seewind Logistik?,wordings|endorsements,NW-5510:3.2|BI-2:1
+q14,NW-5510 deductible,wordings,NW-5510:4.1
+q15,endorsement BI-2 waiting period,endorsements,BI-2:3
+q16,BI-2 limit,endorsements,BI-2:4
+q17,loss after the police closed the street because of a fire next door,endorsements,BI-2:5
+q18,flood sublimit under FL-1,endorsements,FL-1:2
+q19,Is a warehouse in flood zone 4 covered for flood?,endorsements,FL-1:4
+q20,Is restoring the production database covered after the fire?,endorsements,CY-3:3
+q21,When must a deformed purlin be replaced?,guides,RG-ROOF-07:2
+q22,How long does it take to replace a roof purlin bay?,guides,RG-ROOF-07:4
+q23,lead time for steel purlin sections,guides,RG-ROOF-07:5
+q24,oven burner lead time,guides,RG-OVEN-12:5
+q25,How long does recommissioning the oven take?,guides,RG-OVEN-12:4
+q26,conveyor belt replacement time per 10 m,guides,RG-CONV-03:3
+q27,"windscreen with a lane camera, is recalibration needed?",guides,RG-GLASS-01:2
+q28,Is the oven repair covered and how long will it take?,wordings|guides,VM-2291:4.2|RG-OVEN-12:4
+q29,Has the roof leaked before at the Hamburg plant?,notes,CLM-77412-notes:2026-09-19
+q30,Did Vantor ask for an interim payment?,notes,CLM-77412-notes:2026-09-26

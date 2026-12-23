@@ -1,0 +1,14 @@
+# Fraud red flags with evidence
+name: fraud-specialist
+version: "1.6.2"
+owner: claims-specialists
+image: acrlarkspur.azurecr.io/fraud-specialist
+container_app: fraud-specialist
+depends_on:
+  claims-tools: "1.x"
+contract: contracts/fraud-specialist/1.6.2.json
+eval:
+  set: evals/fraud-specialist.jsonl
+  quality_metric: red_flag_recall
+  floor: 0.8
+slo_ms: 800

@@ -1,0 +1,23 @@
+{
+ "currency": "EUR",
+ "per_million_tokens": {
+  "gpt-5.4": {
+   "input": 1.15,
+   "output": 9.2
+  },
+  "gpt-5.4-mini": {
+   "input": 0.23,
+   "output": 1.84
+  },
+  "gpt-4o": {
+   "input": 2.3,
+   "output": 9.2
+  },
+  "text-embedding-3-large": {
+   "input": 0.12,
+   "output": 0
+  }
+ },
+ "cpu_second": 0.0000315,
+ "storage_op_per_10k": 0.004
+}

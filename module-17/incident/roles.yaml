@@ -1,0 +1,8 @@
+# Part 5: who does what during an incident.
+roles:
+  incident_commander: {who: on-call duty manager, does: "decides, assigns, keeps the timer"}
+  technical_lead: {who: on-call platform engineer, does: "diagnoses and fixes"}
+  communications_lead: {who: claims operations lead, does: "updates brokers and the status page"}
+service_target_minutes: 45
+updates: {P1: 15, P2: 30}
+audiences: [hansa, nordwest, direct-customers, internal]

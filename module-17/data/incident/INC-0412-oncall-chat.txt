@@ -1,0 +1,12 @@
+[Teams export] Channel: #inc-claims-oncall · 12 November 2026 · times UTC
+03:47 Azure Monitor: ALERT claim-completion P2 · completion 80.8% over 60 min, 11% below the 91% baseline
+03:49 Daniel Hoff (on-call duty manager): I am incident commander for INC-0412. Severity P2. Timer 45 minutes, target 04:32.
+03:50 Daniel Hoff: @Priya Raman technical lead. @Tomas Lind communications.
+03:52 Priya Raman: Payout step failing for Nordwest only. Error AMOUNT_FORMAT from the payment API.
+03:55 Tomas Lind: First update to Nordwest: payouts delayed, no data lost, next update 04:25.
+04:02 Priya Raman: Replay of CLM-81207: 2.6.1 writes 4.850,00, 2.6.0 writes 4850.00. Prompt change at 03:15.
+04:05 Daniel Hoff: Decision: roll back damage-specialist to 2.6.0. Priya executes.
+04:12 Priya Raman: Rollback done (R-0518). New Nordwest payouts succeed.
+04:18 Priya Raman: Re-queued 66 failed payouts. All paid by 04:26.
+04:25 Tomas Lind: Update to Nordwest and internal: resolved, 66 payouts re-sent, all paid.
+04:30 Daniel Hoff: INC-0412 resolved at 04:30. Postmortem Friday 10:00. Owner: Priya.

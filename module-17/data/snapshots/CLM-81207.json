@@ -1,0 +1,154 @@
+[
+ {
+  "trace_id": "4bf92f3577b34da6a3ce929d0e0e4736",
+  "claim": "CLM-81207",
+  "tenant": "nordwest",
+  "step": 1,
+  "agent": "claims-intake",
+  "agent_version": "1.8.0",
+  "model_deployment": "gpt-5.4-mini",
+  "model_version": "2026-08-07",
+  "prompt_hash": "sha256:2c41…e09a",
+  "captured_at": "2026-11-12T03:31:03Z",
+  "input": {
+   "channel": "broker-portal",
+   "text": "Storm 11 Nov: garage door and car port, Nordwest policy NW-55821"
+  },
+  "tool_responses": [
+   {
+    "tool": "policy_lookup",
+    "response": {
+     "policy": "NW-55821",
+     "deductible_eur": 500,
+     "status": "active"
+    }
+   }
+  ],
+  "cache": {
+   "semantic": "miss",
+   "result": "hit"
+  },
+  "output": {
+   "peril": "storm",
+   "policy": "NW-55821"
+  },
+  "otel": {
+   "span_id": "a16f0e42c1d7b5e3",
+   "parent": null
+  }
+ },
+ {
+  "trace_id": "4bf92f3577b34da6a3ce929d0e0e4736",
+  "claim": "CLM-81207",
+  "tenant": "nordwest",
+  "step": 2,
+  "agent": "coverage-specialist",
+  "agent_version": "2.1.0",
+  "model_deployment": "gpt-5.4-mini",
+  "model_version": "2026-08-07",
+  "prompt_hash": "sha256:7d0b…11c3",
+  "captured_at": "2026-11-12T03:31:06Z",
+  "input": {
+   "peril": "storm",
+   "policy": "NW-55821"
+  },
+  "tool_responses": [
+   {
+    "tool": "wording_search",
+    "response": {
+     "clause": "NW-STD 2.2 Storm",
+     "covered": true
+    }
+   }
+  ],
+  "cache": {
+   "semantic": "miss",
+   "result": "skip"
+  },
+  "output": {
+   "covered": true,
+   "clause": "NW-STD 2.2"
+  },
+  "otel": {
+   "span_id": "b26f0e42c1d7b5e3",
+   "parent": "a16f0e42c1d7b5e3"
+  }
+ },
+ {
+  "trace_id": "4bf92f3577b34da6a3ce929d0e0e4736",
+  "claim": "CLM-81207",
+  "tenant": "nordwest",
+  "step": 3,
+  "agent": "damage-specialist",
+  "agent_version": "2.6.1",
+  "model_deployment": "gpt-5.4-mini",
+  "model_version": "2026-08-07",
+  "prompt_hash": "sha256:91fa…4b7e",
+  "captured_at": "2026-11-12T03:31:09Z",
+  "input": {
+   "photos": 4,
+   "quote": "Q-81207-1"
+  },
+  "tool_responses": [
+   {
+    "tool": "quote_lookup",
+    "response": {
+     "quote": "Q-81207-1",
+     "total": 5350,
+     "currency": "EUR"
+    }
+   }
+  ],
+  "cache": {
+   "semantic": "miss",
+   "result": "skip"
+  },
+  "output": {
+   "amount": "4.850,00",
+   "currency": "EUR",
+   "note": "quote 5,350 minus deductible 500"
+  },
+  "otel": {
+   "span_id": "c36f0e42c1d7b5e3",
+   "parent": "b26f0e42c1d7b5e3"
+  }
+ },
+ {
+  "trace_id": "4bf92f3577b34da6a3ce929d0e0e4736",
+  "claim": "CLM-81207",
+  "tenant": "nordwest",
+  "step": 4,
+  "agent": "claims-tools",
+  "agent_version": "1.4.2",
+  "model_deployment": "gpt-5.4-mini",
+  "model_version": "2026-08-07",
+  "prompt_hash": "sha256:0000…0000",
+  "captured_at": "2026-11-12T03:31:12Z",
+  "input": {
+   "amount": "4.850,00",
+   "iban": "DE89…3000"
+  },
+  "tool_responses": [
+   {
+    "tool": "payment_api.create_transfer",
+    "response": {
+     "status": 400,
+     "error": "AMOUNT_FORMAT",
+     "message": "amount must match ^\\d+\\.\\d{2}$"
+    }
+   }
+  ],
+  "cache": {
+   "semantic": "miss",
+   "result": "skip"
+  },
+  "output": {
+   "status": "failed",
+   "error": "AMOUNT_FORMAT"
+  },
+  "otel": {
+   "span_id": "d46f0e42c1d7b5e3",
+   "parent": "c36f0e42c1d7b5e3"
+  }
+ }
+]

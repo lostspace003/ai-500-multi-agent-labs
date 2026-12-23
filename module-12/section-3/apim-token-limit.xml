@@ -1,0 +1,21 @@
+<!-- Part 3: API Management in front of the model deployments. One product per broker tier; tokens counted per broker subscription key. -->
+<policies>
+  <inbound>
+    <base />
+    <choose>
+      <when condition="@(context.Product.Name == &quot;premium&quot;)">
+        <llm-token-limit counter-key="@(context.Subscription.Id)" token-quota="2000000" token-quota-period="Hourly" estimate-prompt-tokens="true" />
+      </when>
+      <when condition="@(context.Product.Name == &quot;standard&quot;)">
+        <llm-token-limit counter-key="@(context.Subscription.Id)" token-quota="800000" token-quota-period="Hourly" estimate-prompt-tokens="true" />
+      </when>
+      <otherwise>
+        <llm-token-limit counter-key="@(context.Subscription.Id)" token-quota="100000" token-quota-period="Hourly" estimate-prompt-tokens="true" />
+      </otherwise>
+    </choose>
+    <llm-emit-token-metric namespace="larkspur-llm">
+      <dimension name="tenant" value="@(context.Subscription.Name)" />
+      <dimension name="agent" value="@(context.Request.Headers.GetValueOrDefault(&quot;X-Agent&quot;, &quot;unknown&quot;))" />
+    </llm-emit-token-metric>
+  </inbound>
+</policies>

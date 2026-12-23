@@ -1,0 +1,4 @@
+pyyaml>=6.0
+pypdf>=4.0
+azure-identity>=1.19.0
+azure-storage-blob>=12.20.0

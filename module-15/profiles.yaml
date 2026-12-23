@@ -1,0 +1,5 @@
+# Part 5: service profiles per segment: model ceiling, context, latency and cost targets.
+profiles:
+  premium:  {tenants: [hansa, direct], max_tier: 3, context_budget: 1.0, p95_s: 3, eur_per_request: 0.030}
+  standard: {tenants: [nordwest], max_tier: 3, context_budget: 0.7, p95_s: 6, eur_per_request: 0.015}
+  bulk_api: {tenants: [partner-api], max_tier: 1, context_budget: 0.2, p95_s: 1, eur_per_request: 0.001}

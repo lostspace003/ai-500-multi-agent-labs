@@ -1,0 +1,41 @@
+{
+ "schemaId": "azureMonitorCommonAlertSchema",
+ "data": {
+  "essentials": {
+   "alertId": "/subscriptions/0000/providers/Microsoft.AlertsManagement/alerts/damage-specialist-schema-violations",
+   "alertRule": "damage-specialist-schema-violations",
+   "severity": "Sev1",
+   "signalType": "Metric",
+   "monitorCondition": "Fired",
+   "monitoringService": "Platform",
+   "alertTargetIDs": [
+    "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.App/containerApps/damage-specialist"
+   ],
+   "configurationItems": [
+    "damage-specialist"
+   ],
+   "firedDateTime": "2026-10-14T14:20:11Z",
+   "description": "schema_violation_rate above threshold"
+  },
+  "alertContext": {
+   "conditionType": "SingleResourceMultipleMetricCriteria",
+   "condition": {
+    "windowSize": "PT15M",
+    "allOf": [
+     {
+      "metricName": "schema_violation_rate",
+      "metricNamespace": "Larkspur/Agents",
+      "operator": "GreaterThan",
+      "threshold": 0.01,
+      "timeAggregation": "Average",
+      "metricValue": 0.024
+     }
+    ]
+   }
+  },
+  "customProperties": {
+   "agent": "damage-specialist",
+   "environment": "production"
+  }
+ }
+}

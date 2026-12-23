@@ -1,0 +1,15 @@
+ResourceId,MeterCategory,CostInBillingCurrency,Currency,tag_agent,tag_version
+/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.App/containerApps/claims-tools,Azure Container Apps,3100,EUR,claims-tools,1.1.0
+/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.App/containerApps/coverage-specialist,Azure Container Apps,3400,EUR,coverage-specialist,1.5.0
+/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.App/containerApps/coverage-specialist,Azure Container Apps,2900,EUR,coverage-specialist,1.3.2
+/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.App/containerApps/damage-specialist,Azure Container Apps,3300,EUR,damage-specialist,1.2.1
+/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.App/containerApps/bi-specialist,Azure Container Apps,2800,EUR,bi-specialist,1.2.0
+/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.App/containerApps/fraud-specialist,Azure Container Apps,3600,EUR,fraud-specialist,2.0.1
+/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.App/containerApps/fraud-specialist,Azure Container Apps,2400,EUR,fraud-specialist,1.5.4
+/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.App/containerApps/claims-assessor,Azure Container Apps,9800,EUR,claims-assessor,2.4.0
+/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.App/containerApps/claims-assessor,Azure Container Apps,2900,EUR,claims-assessor,2.2.0
+/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.App/containerApps/compliance-supervisor,Azure Container Apps,4100,EUR,compliance-supervisor,1.1.0
+/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.App/containerApps/claims-intake,Azure Container Apps,6200,EUR,claims-intake,3.2.0
+/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.App/containerApps/claims-summarizer,Azure Container Apps,1700,EUR,claims-summarizer,1.0.3
+/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.DocumentDB/databaseAccounts/cos-lk-prod,Azure Cosmos DB,5200,EUR,shared,
+/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.Search/searchServices/srch-lk-prod,Azure AI Search,2100,EUR,shared,

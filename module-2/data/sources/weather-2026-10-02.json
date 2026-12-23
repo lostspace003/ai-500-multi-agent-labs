@@ -1,0 +1,21 @@
+{
+  "station": "Hamburg-Fuhlsbuettel",
+  "date": "2026-10-02",
+  "observations": [
+    {
+      "time": "03:00",
+      "wind_kmh": 92,
+      "gust_kmh": 118,
+      "rain_mm": 4.1,
+      "lightning": false
+    },
+    {
+      "time": "04:00",
+      "wind_kmh": 88,
+      "gust_kmh": 109,
+      "rain_mm": 6.3,
+      "lightning": false
+    }
+  ],
+  "storm_warning": "DWD level 3, 2026-10-01 18:00 to 2026-10-02 09:00"
+}

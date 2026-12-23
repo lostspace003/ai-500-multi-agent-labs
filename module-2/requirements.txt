@@ -1,0 +1,10 @@
+agent-framework>=1.21,<2
+azure-identity>=1.19.0
+python-dotenv>=1.0.0
+pypdf>=5.0
+# Part 7: LangChain, LangGraph and a local Hugging Face model (CPU; no sign-in, no token)
+langchain>=1.4
+langchain-openai>=1.7
+langgraph>=1.2
+transformers>=5.0
+torch>=2.6

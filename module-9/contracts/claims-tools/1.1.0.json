@@ -1,0 +1,19 @@
+{
+ "agent": "claims-tools",
+ "version": "1.1.0",
+ "tools": {},
+ "input": {
+  "$ref": "handoff.json"
+ },
+ "output": {
+  "type": "object",
+  "properties": {
+   "result": {
+    "type": "object"
+   }
+  },
+  "required": [
+   "result"
+  ]
+ }
+}

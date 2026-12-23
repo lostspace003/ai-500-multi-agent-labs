@@ -1,0 +1,6 @@
+{"at":"2026-11-20T14:02:00Z","alert":"payment-gateway-timeout","failed_transfers":34}
+{"at":"2026-11-20T14:03:00Z","alert":"payment-gateway-timeout","failed_transfers":41}
+{"at":"2026-11-20T14:09:00Z","alert":"payment-gateway-timeout","failed_transfers":6}
+{"at":"2026-11-20T14:31:00Z","alert":"payment-gateway-timeout","failed_transfers":27,"note":"primary restored at 14:20, back on primary"}
+{"at":"2026-11-20T14:44:00Z","alert":"payment-gateway-timeout","failed_transfers":30,"note":"primary restored at 14:40"}
+{"at":"2026-11-20T14:52:00Z","alert":"payment-gateway-timeout","failed_transfers":25}

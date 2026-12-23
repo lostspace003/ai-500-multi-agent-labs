@@ -1,0 +1,12 @@
+// Part 3: claim completion over a rolling window, against the 91% baseline (Module 13 workspace).
+// Before the incident the window was 60 minutes; it is now 10.
+let baseline = 0.91;
+let window = 10m;
+AppTraces
+| where TimeGenerated > ago(window)
+| where Properties.step in ("payment", "decision")
+| summarize completed = countif(Properties.outcome == "completed"), total = count()
+| extend completion = todouble(completed) / total
+| extend drop = (baseline - completion) / baseline
+| where drop >= 0.10
+| extend severity = iff(drop >= 0.50, "P1", "P2")

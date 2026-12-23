@@ -1,0 +1,4 @@
+{"at":"2026-11-20T09:00:00Z","caller":"nordwest-broker-agent","pinned_version":"1.x","path":"/summaries"}
+{"at":"2026-11-20T09:05:00Z","caller":"hansa-broker-agent","pinned_version":null,"path":"/summaries"}
+{"at":"2026-11-20T09:10:00Z","caller":"monthly-report-job","pinned_version":"1.0.3","path":"/summaries"}
+{"at":"2027-01-05T09:00:00Z","caller":"nordwest-broker-agent","pinned_version":"1.x","path":"/summaries"}

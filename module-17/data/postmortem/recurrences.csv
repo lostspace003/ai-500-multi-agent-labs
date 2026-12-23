@@ -1,0 +1,4 @@
+incident,date,cause,minutes_to_restore,how
+INC-0412,2026-11-12,amount format after prompt change,43,by hand
+INC-0431,2026-12-03,amount format after a new broker template,18,by hand with replay and the A3 alert
+INC-0447,2026-12-21,amount format from a tool update,1.5,runbook RB-09

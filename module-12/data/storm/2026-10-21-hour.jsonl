@@ -1,0 +1,192 @@
+{"minute":0,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":0,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":0,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":0,"tenant":"partner-sandbox","pool":"interactive","tokens":4000,"requests":12}
+{"minute":1,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":1,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":1,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":2,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":2,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":2,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":3,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":3,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":3,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":4,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":4,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":4,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":5,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":5,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":5,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":5,"tenant":"partner-sandbox","pool":"interactive","tokens":4000,"requests":12}
+{"minute":6,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":6,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":6,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":7,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":7,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":7,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":8,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":8,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":8,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":9,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":9,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":9,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":10,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":10,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":10,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":10,"tenant":"partner-sandbox","pool":"interactive","tokens":4000,"requests":12}
+{"minute":11,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":11,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":11,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":12,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":12,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":12,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":13,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":13,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":13,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":14,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":14,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":14,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":15,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":15,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":15,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":15,"tenant":"partner-sandbox","pool":"interactive","tokens":4000,"requests":12}
+{"minute":16,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":16,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":16,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":17,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":17,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":17,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":18,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":18,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":18,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":19,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":19,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":19,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":20,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":20,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":20,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":20,"tenant":"partner-sandbox","pool":"interactive","tokens":4000,"requests":12}
+{"minute":21,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":21,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":21,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":22,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":22,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":22,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":23,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":23,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":23,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":24,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":24,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":24,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":25,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":25,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":25,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":25,"tenant":"partner-sandbox","pool":"interactive","tokens":4000,"requests":12}
+{"minute":26,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":26,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":26,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":27,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":27,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":27,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":28,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":28,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":28,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":29,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":29,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":29,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":30,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":30,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":30,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":30,"tenant":"partner-sandbox","pool":"interactive","tokens":4000,"requests":12}
+{"minute":31,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":31,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":31,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":32,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":32,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":32,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":33,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":33,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":33,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":34,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":34,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":34,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":35,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":35,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":35,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":35,"tenant":"partner-sandbox","pool":"interactive","tokens":4000,"requests":12}
+{"minute":36,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":36,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":36,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":37,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":37,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":37,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":38,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":38,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":38,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":39,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":39,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":39,"tenant":"nordwest","pool":"interactive","tokens":104000,"requests":180,"kind":"batch re-assessment"}
+{"minute":40,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":40,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":40,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":40,"tenant":"partner-sandbox","pool":"interactive","tokens":4000,"requests":12}
+{"minute":41,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":41,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":41,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":42,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":42,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":42,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":43,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":43,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":43,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":44,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":44,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":44,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":45,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":45,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":45,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":45,"tenant":"partner-sandbox","pool":"interactive","tokens":4000,"requests":12}
+{"minute":46,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":46,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":46,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":47,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":47,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":47,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":48,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":48,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":48,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":49,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":49,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":49,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":50,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":50,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":50,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":50,"tenant":"partner-sandbox","pool":"interactive","tokens":4000,"requests":12}
+{"minute":51,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":51,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":51,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":52,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":52,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":52,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":53,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":53,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":53,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":54,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":54,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":54,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":55,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":55,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":55,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":55,"tenant":"partner-sandbox","pool":"interactive","tokens":4000,"requests":12}
+{"minute":56,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":56,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":56,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":57,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":57,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":57,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":58,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":58,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":58,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}
+{"minute":59,"tenant":"hansa","pool":"interactive","tokens":21000,"requests":70}
+{"minute":59,"tenant":"direct","pool":"interactive","tokens":9000,"requests":32}
+{"minute":59,"tenant":"nordwest","pool":"interactive","tokens":8000,"requests":28,"kind":"interactive"}

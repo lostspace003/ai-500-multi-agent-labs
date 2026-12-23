@@ -1,0 +1,40 @@
+{
+ "session_id": "S-2024-11-04-0912",
+ "policyholder_id": "P-10482",
+ "channel": "web chat",
+ "policy": "MT-40817",
+ "started_at": "2024-11-04T09:12:00+01:00",
+ "turns": [
+  {
+   "role": "user",
+   "text": "Hi, a stone hit my windscreen on the A7 yesterday. There is a crack across the driver side."
+  },
+  {
+   "role": "assistant",
+   "text": "I am sorry to hear that. I have opened glass claim CLM-61120 for your VW Golf HH-JP 482. Do you have a preferred glass workshop?"
+  },
+  {
+   "role": "user",
+   "text": "Autoglas Nord in Altona did my last car, they were fine. Best to call me on my mobile when it is booked, I do not read emails much."
+  },
+  {
+   "role": "assistant",
+   "text": "Noted: Autoglas Nord, and a call on your mobile. Your glass cover has no excess, so the replacement is free of charge."
+  },
+  {
+   "role": "user",
+   "text": "Great. One more thing: does breakdown cover include towing my trailer?"
+  },
+  {
+   "role": "assistant",
+   "text": "Breakdown cover includes a trailer attached at the time of the breakdown, up to 3.5 tonnes in total."
+  }
+ ],
+ "outcome": {
+  "claim": "CLM-61120",
+  "status": "settled",
+  "settled_at": "2024-11-12",
+  "amount_eur": 640,
+  "supplier": "Autoglas Nord"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "claims-tools": "1.1.0",
+ "coverage-specialist": "1.4.0",
+ "damage-specialist": "1.3.0",
+ "bi-specialist": "1.2.0",
+ "fraud-specialist": "1.6.2",
+ "claims-assessor": "2.4.0",
+ "compliance-supervisor": "1.1.0",
+ "claims-intake": "3.2.0"
+}

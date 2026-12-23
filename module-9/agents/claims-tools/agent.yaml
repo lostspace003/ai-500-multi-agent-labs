@@ -1,0 +1,13 @@
+# MCP server: policy wording, repair quote, policyholder, inspection booking
+name: claims-tools
+version: "1.1.0"
+owner: claims-platform
+image: acrlarkspur.azurecr.io/claims-tools
+container_app: claims-tools
+depends_on: {}
+contract: contracts/claims-tools/1.1.0.json
+eval:
+  set: evals/claims-tools.jsonl
+  quality_metric: tool_call_success
+  floor: 0.98
+slo_ms: 500

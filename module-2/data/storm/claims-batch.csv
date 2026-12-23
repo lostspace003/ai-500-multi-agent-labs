@@ -1,0 +1,13 @@
+claim_id,policy_id,insured,city,loss_type,reported,first_estimate_eur
+CLM-77412,VM-2291,Vantor Manufacturing GmbH,Hamburg,fire,2026-10-02,180000
+CLM-77418,VM-1044,Nordhafen Logistik,Hamburg,storm roof damage,2026-10-02,64000
+CLM-77421,VM-3307,Brenner Kaelte GmbH,Bremen,flood,2026-10-02,210000
+CLM-77425,VM-2810,Albers Moebel,Lueneburg,storm roof damage,2026-10-02,38000
+CLM-77430,VM-1950,Kieler Druck AG,Kiel,water damage,2026-10-03,52000
+CLM-77433,VM-4421,Elbe Chemie,Stade,storm damage,2026-10-03,97000
+CLM-77437,VM-3198,Ostsee Fisch,Rostock,power outage spoilage,2026-10-03,45000
+CLM-77441,VM-2075,Hansa Textil,Hamburg,flood,2026-10-03,120000
+CLM-77446,VM-5012,Weser Stahl,Bremen,storm damage,2026-10-04,310000
+CLM-77450,VM-1388,Fehmarn Ferien,Fehmarn,storm roof damage,2026-10-04,29000
+CLM-77455,VM-2644,Luebeck Marzipan,Luebeck,water damage,2026-10-04,41000
+CLM-77459,VM-3870,Harburg Automotive,Hamburg,fire,2026-10-04,150000

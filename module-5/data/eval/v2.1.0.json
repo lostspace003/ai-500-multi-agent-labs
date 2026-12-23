@@ -1,0 +1,6 @@
+{
+ "version": "v2.1.0",
+ "branch": "feature/missing-document-escalation",
+ "change": "escalate whenever a document the assessment would normally rely on is missing",
+ "stability_pass_rate": 0.96
+}

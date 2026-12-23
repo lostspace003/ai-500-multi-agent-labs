@@ -1,0 +1,4 @@
+agent-framework>=1.21,<2
+azure-identity>=1.19.0
+python-dotenv>=1.0.0
+pypdf>=5.0

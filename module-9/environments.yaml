@@ -1,0 +1,32 @@
+# One block per environment: every resource and identity is its own. Checked by section-5/environments.py.
+repository: larkspur/claims-agents
+environments:
+  development:
+    foundry: aif-lk-dev
+    key_vault: kv-lk-dev
+    identity: id-lk-deploy-dev
+    cosmos: cos-lk-dev
+    data: synthetic
+    model: gpt-5.4-mini
+    oidc_subject: "repo:larkspur/claims-agents:environment:development"
+    required_reviewers: []
+  staging:
+    foundry: aif-lk-stg
+    key_vault: kv-lk-prod
+    identity: id-lk-deploy-stg
+    cosmos: cos-lk-stg
+    data: anonymized
+    model: gpt-5.4
+    oidc_subject: "repo:larkspur/claims-agents:environment:production"
+    required_reviewers: []
+  production:
+    foundry: aif-lk-prod
+    key_vault: kv-lk-prod
+    identity: id-lk-deploy-prod
+    cosmos: cos-lk-prod
+    data: real
+    model: gpt-5.4
+    oidc_subject: "repo:larkspur/claims-agents:environment:production"
+    required_reviewers:
+      - claims-platform-leads
+    wait_timer_minutes: 30

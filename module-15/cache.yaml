@@ -1,0 +1,11 @@
+# Part 2: cache layers, in the order they are tried.
+prompt_cache: {system_prompt_tokens: 2400, discount: 0.1}   # cached input tokens billed at a tenth of the input price
+result_cache:                                                # deterministic lookups, by key
+  ttl_minutes: 60
+  intents: [status]                                          # answered from the claim record, never the model
+semantic_cache:
+  threshold: 0.6
+  ttl_hours: 24
+  never: [status]                                            # personal, per claim: never shared across policyholders
+eur_per_model_call: 0.012
+invalidate_on: ["wording:VM-3310"]                           # a new wording version clears dependent answers

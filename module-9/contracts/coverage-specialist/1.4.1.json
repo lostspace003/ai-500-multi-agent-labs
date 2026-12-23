@@ -1,0 +1,72 @@
+{
+ "agent": "coverage-specialist",
+ "version": "1.4.1",
+ "tools": {
+  "get_policy": {
+   "required": [
+    "policy"
+   ],
+   "properties": {
+    "policy": {
+     "type": "string"
+    }
+   }
+  },
+  "get_wording": {
+   "required": [
+    "policy"
+   ],
+   "properties": {
+    "policy": {
+     "type": "string"
+    },
+    "clause": {
+     "type": "string"
+    }
+   }
+  },
+  "lookup_policyholder": {
+   "required": [
+    "policy"
+   ],
+   "properties": {
+    "policy": {
+     "type": "string"
+    }
+   }
+  }
+ },
+ "input": {
+  "$ref": "handoff.json"
+ },
+ "output": {
+  "type": "object",
+  "properties": {
+   "position": {
+    "type": "string",
+    "enum": [
+     "covered",
+     "partially covered",
+     "not covered",
+     "unclear"
+    ]
+   },
+   "deductible_eur": {
+    "type": "integer"
+   },
+   "confidence": {
+    "type": "number"
+   }
+  },
+  "required": [
+   "position",
+   "deductible_eur",
+   "confidence"
+  ]
+ },
+ "promises": {
+  "slo_ms": 900,
+  "eval_floor": 0.9,
+  "quality_metric": "coverage_accuracy"
+ }
+}

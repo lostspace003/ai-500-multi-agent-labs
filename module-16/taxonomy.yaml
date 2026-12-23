@@ -1,0 +1,8 @@
+# Part 5: why reviewers reject, and which agent the reason points to.
+reasons:
+  policy_interpretation: {agent: coverage-specialist, label: "Wrong policy interpretation"}
+  amount: {agent: damage-specialist, label: "Wrong amount"}
+  evidence: {agent: claims-intake, label: "Missing evidence"}
+  tier_mismatch: {agent: claims-assessor, label: "Customer tier or broker mismatch"}
+  other: {agent: null, label: "Other"}
+regression_per_month: 100

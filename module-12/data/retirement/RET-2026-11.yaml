@@ -1,0 +1,6 @@
+# Part 5: a retirement proposal, as filed by the product team.
+id: RET-2026-11
+agent: claims-summarizer
+version: 1.0.3
+proposed_by: product (l.chen)
+reason: 6 requests in October; replaced by claims-assessor 2.4 summaries

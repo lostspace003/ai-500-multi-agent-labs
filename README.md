@@ -9,8 +9,8 @@ The hands-on labs for the AI-500 video course. Watch a lesson, then build the sa
 ## Start here
 
 1. Read [Before you start](Before%20you%20start.pdf): the accounts, tools and Azure resources the labs use.
-2. Select **Code**, then **Download ZIP**, and unpack it. Where a guide says `labs/module-01`, it means the folder `module-1` here.
-3. Follow the lab guide in `module-1`.
+2. Select **Code**, then **Download ZIP**, and unpack it. Where a guide says `labs/module-01`, it means the folder `module-1` here, and the same for the other modules.
+3. Follow the lab guide in `module-1`, then go on in order. From lab 9 on, every part runs on your machine with sample files; the Azure steps are optional.
 
 ## The labs
 
@@ -19,14 +19,28 @@ Everything happens at Larkspur Mutual, an invented insurance company.
 | Lab | You build | Lab guide | Demo guide |
 |---|---|---|---|
 | [1](module-1) | A durable claims agent: a bounded loop, function tools, plan and critique, checkpoints, forks, and a move from Agents v1 to v2 | [PDF](module-1/Module%201%20-%20Lab%20guide.pdf) | [PDF](module-1/Module%201%20-%20Demo%20guide.pdf) |
-
-The next lab is added when its videos are published.
+| [2](module-2) | A claims team: four specialists behind a coordinator, a compliance gate, parallel evidence with a quorum, retries and a circuit breaker | [PDF](module-2/Module%202%20-%20Lab%20guide.pdf) | [PDF](module-2/Module%202%20-%20Demo%20guide.pdf) |
+| [3](module-3) | A team sized to the claim: a planner, a capability registry, handoff contracts, replanning and release metrics | [PDF](module-3/Module%203%20-%20Lab%20guide.pdf) | [PDF](module-3/Module%203%20-%20Demo%20guide.pdf) |
+| [4](module-4) | A platform for partner agents: agent cards, a registry in Cosmos DB, shared claim state, broker isolation and conflict resolution | [PDF](module-4/Module%204%20-%20Lab%20guide.pdf) | [PDF](module-4/Module%204%20-%20Demo%20guide.pdf) |
+| [5](module-5) | A policy-grade claims assessor: layered reasoning, prompt shields, guardrails, prompt versions and a regression gate | [PDF](module-5/Module%205%20-%20Lab%20guide.pdf) | [PDF](module-5/Module%205%20-%20Demo%20guide.pdf) |
+| [6](module-6) | The claim tools as an estate: an MCP server on Container Apps with identity, resilience, health routing, validation and versions | [PDF](module-6/Module%206%20-%20Lab%20guide.pdf) | [PDF](module-6/Module%206%20-%20Demo%20guide.pdf) |
+| [7](module-7) | Search that finds the right clause: indexing, a labelled question set, source routing, chunking and tuning | [PDF](module-7/Module%207%20-%20Lab%20guide.pdf) | [PDF](module-7/Module%207%20-%20Demo%20guide.pdf) |
+| [8](module-8) | Safe memory for each policyholder: typed memories in Cosmos DB, ranking, a token budget, retention and isolation | [PDF](module-8/Module%208%20-%20Lab%20guide.pdf) | [PDF](module-8/Module%208%20-%20Demo%20guide.pdf) |
+| [9](module-9) | One release system for eight agents: a dependency graph, contract checks, a pipeline, canary, environments and rollback | [PDF](module-9/Module%209%20-%20Lab%20guide.pdf) | [PDF](module-9/Module%209%20-%20Demo%20guide.pdf) |
+| [10](module-10) | Least privilege for every agent: scoped identities, elevation, network paths, tenant checks, a key per broker and field filters | [PDF](module-10/Module%2010%20-%20Lab%20guide.pdf) | [PDF](module-10/Module%2010%20-%20Demo%20guide.pdf) |
+| [11](module-11) | Fair, explainable and private decisions: bias checks, a fairness gate, explanations, redaction, EU processing and a review board | [PDF](module-11/Module%2011%20-%20Lab%20guide.pdf) | [PDF](module-11/Module%2011%20-%20Demo%20guide.pdf) |
+| [12](module-12) | The agent lifecycle: an inventory, model retirements, quota tiers, chargeback, retirement and endpoint sunset | [PDF](module-12/Module%2012%20-%20Lab%20guide.pdf) | [PDF](module-12/Module%2012%20-%20Demo%20guide.pdf) |
+| [13](module-13) | Observability: a trace waterfall, OpenTelemetry, structured logs, dashboards, alerts and behaviour drift | [PDF](module-13/Module%2013%20-%20Lab%20guide.pdf) | [PDF](module-13/Module%2013%20-%20Demo%20guide.pdf) |
+| [14](module-14) | Evaluation of the whole claim: journeys, a calibrated judge, synthetic claims, a gold baseline and drift checks | [PDF](module-14/Module%2014%20-%20Lab%20guide.pdf) | [PDF](module-14/Module%2014%20-%20Demo%20guide.pdf) |
+| [15](module-15) | The platform back within budget: model tiers, caches, digests, context budgets and service profiles | [PDF](module-15/Module%2015%20-%20Lab%20guide.pdf) | [PDF](module-15/Module%2015%20-%20Demo%20guide.pdf) |
+| [16](module-16) | People in control: approval rules, Teams approvals, timeouts, reviewer checks and audit records | [PDF](module-16/Module%2016%20-%20Lab%20guide.pdf) | [PDF](module-16/Module%2016%20-%20Demo%20guide.pdf) |
+| [17](module-17) | An incident turned into a fix: replay, root cause, faster detection, a runbook and a blameless postmortem | [PDF](module-17/Module%2017%20-%20Lab%20guide.pdf) | [PDF](module-17/Module%2017%20-%20Demo%20guide.pdf) |
 
 ## Good to know
 
 - Copy `.env.example` to `.env` and put your own values there. `.env` is never uploaded: `.gitignore` keeps it out.
-- Use the model names in `.env.example`. They are the ones lab 1 was built with.
-- The code signs in with `az login`, so it needs no keys.
+- Use the model names in `.env.example`. They are the ones the labs were built with.
+- The code signs in with `az login`, so it needs no keys. In lab 13 you can also send traces to Application Insights; that connection string goes in your `.env` only.
 - Azure resources cost money while they exist. The guides end with the clean-up steps.
 - All names, claims and policies are invented.
 

@@ -1,0 +1,21 @@
+[
+ {
+  "at": "2026-11-11T16:40:00Z",
+  "kind": "config",
+  "target": "cache.yaml",
+  "change": "semantic ttl 24h -> 12h"
+ },
+ {
+  "at": "2026-11-12T03:15:00Z",
+  "kind": "prompt",
+  "target": "damage-specialist",
+  "change": "2.6.0 -> 2.6.1 (localised amounts for Nordwest)",
+  "by": "release pipeline R-0517"
+ },
+ {
+  "at": "2026-11-12T03:15:00Z",
+  "kind": "agent",
+  "target": "damage-specialist",
+  "change": "image 2.6.0 -> 2.6.1"
+ }
+]

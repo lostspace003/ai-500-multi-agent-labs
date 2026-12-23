@@ -1,0 +1,8 @@
+# Part 4: automated runbook for payment gateway timeouts (diagnosed by hand 3 times since May).
+id: RB-07-payment-failover
+trigger: {alert: payment-gateway-timeout, min_failed_transfers: 20, window_minutes: 5}
+action: switch claims-tools to the backup payment provider
+idempotent: true               # already on backup: do nothing
+time_limit_seconds: 120         # give up and page a person after 2 minutes
+max_runs_per_hour: 2            # never flap between providers
+verify: {metric: payout_success, at_least: 0.95, after_seconds: 60}

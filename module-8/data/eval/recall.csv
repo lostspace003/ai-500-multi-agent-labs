@@ -1,0 +1,8 @@
+id,policyholder_id,question,expected
+r01,P-10482,How do we contact him?,critical:contact
+r02,P-10482,Where is the car kept overnight?,address|vehicle
+r03,P-10482,Which workshop for the body work?,workshop-body
+r04,P-10482,Has he claimed with us before?,claims
+r05,P-10482,Does he need a rental car?,rental
+r06,P-10482,Who may speak for him?,relay
+r07,P-20177,How does she want to be contacted?,contact

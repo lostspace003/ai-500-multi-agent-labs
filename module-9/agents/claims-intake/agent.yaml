@@ -1,0 +1,14 @@
+# Policyholder-facing intake assistant
+name: claims-intake
+version: "3.2.0"
+owner: claims-platform
+image: acrlarkspur.azurecr.io/claims-intake
+container_app: claims-intake
+depends_on:
+  claims-assessor: "2.x"
+contract: contracts/claims-intake/3.2.0.json
+eval:
+  set: evals/claims-intake.jsonl
+  quality_metric: task_success
+  floor: 0.9
+slo_ms: 1500

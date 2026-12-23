@@ -1,0 +1,26 @@
+{
+  "line": 2,
+  "readings": [
+    {
+      "time": "03:36",
+      "oven_temp_c": 212,
+      "controller_fault": false
+    },
+    {
+      "time": "03:38",
+      "oven_temp_c": 287,
+      "controller_fault": true
+    },
+    {
+      "time": "03:40",
+      "oven_temp_c": 414,
+      "controller_fault": true
+    },
+    {
+      "time": "03:41",
+      "oven_temp_c": null,
+      "controller_fault": null,
+      "note": "sensor offline"
+    }
+  ]
+}

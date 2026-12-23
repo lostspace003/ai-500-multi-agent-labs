@@ -1,0 +1,19 @@
+{
+ "agent": "damage-specialist",
+ "version": "1.3.0",
+ "tools": {},
+ "input": {
+  "$ref": "handoff.json"
+ },
+ "output": {
+  "type": "object",
+  "properties": {
+   "result": {
+    "type": "object"
+   }
+  },
+  "required": [
+   "result"
+  ]
+ }
+}

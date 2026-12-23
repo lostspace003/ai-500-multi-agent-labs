@@ -1,0 +1,29 @@
+{
+ "session_id": "S-2026-01-14-1530",
+ "policyholder_id": "P-10482",
+ "channel": "web chat",
+ "policy": "MT-40817",
+ "started_at": "2026-01-14T15:30:00+01:00",
+ "turns": [
+  {
+   "role": "user",
+   "text": "My renewal letter came. Is the address still right? Bahrenfelder Strasse 112 in Altona, the car is in the garage behind the house."
+  },
+  {
+   "role": "assistant",
+   "text": "Yes, Bahrenfelder Strasse 112, 22765 Hamburg, with the car garaged at home. Your renewal for 2026 keeps no-claims class SF 7."
+  },
+  {
+   "role": "user",
+   "text": "Fine. For updates on anything, could you send an SMS as well as calling?"
+  },
+  {
+   "role": "assistant",
+   "text": "Of course: SMS updates added for your policy."
+  }
+ ],
+ "outcome": {
+  "renewal": "MT-40817 renewed for 2026",
+  "no_claims_class": "SF 7"
+ }
+}

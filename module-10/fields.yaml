@@ -1,0 +1,57 @@
+# Part 6: what each agent receives, why, and on what legal basis. Fields not listed are dropped.
+categories:
+  claim: claim
+  policy: contract
+  policyholder: identity
+  name: identity
+  date_of_birth: identity
+  address: contact
+  email: contact
+  phone: contact
+  iban: financial
+  peril: claim
+  loss_date: claim
+  location: claim
+  vehicle: claim
+  damage: claim
+  photos: claim
+  quotes: financial
+  other_party: third_party
+  other_insurer: third_party
+  liability: claim
+  injuries: health
+  medical_report: health
+  police_report: claim
+  claim_history: claim
+  contact_rule: contact
+  rental: claim
+  reserve_eur: financial
+  adjuster_notes: claim
+agents:
+  coverage-specialist:
+    purpose: coverage position under the policy
+    legal_basis: contract (GDPR 6(1)(b))
+    retention: 10 years with the claim file
+    fields: [claim, policy, peril, loss_date, location, vehicle]
+  damage-specialist:
+    purpose: repair scope and cost
+    legal_basis: contract (GDPR 6(1)(b))
+    retention: 10 years with the claim file
+    fields: [claim, vehicle, damage, photos, quotes, rental]
+  fraud-specialist:
+    purpose: fraud red flags
+    legal_basis: legitimate interest, fraud prevention (GDPR 6(1)(f))
+    retention: 10 years with the claim file
+    fields: [claim, policy, policyholder, peril, loss_date, location, other_party, liability, police_report, claim_history]
+    mask: [iban, phone]
+  liability-desk:
+    purpose: third-party injury and recovery
+    legal_basis: legal claims (GDPR 9(2)(f))
+    retention: 10 years with the claim file
+    fields: [claim, policy, other_party, other_insurer, liability, injuries, medical_report, police_report]
+  claims-intake:
+    purpose: contact with the policyholder
+    legal_basis: contract (GDPR 6(1)(b))
+    retention: 10 years with the claim file
+    fields: [claim, name, email, contact_rule, rental]
+    mask: [address]

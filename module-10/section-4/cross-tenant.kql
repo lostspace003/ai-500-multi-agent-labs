@@ -1,0 +1,9 @@
+// Part 4: Sentinel scheduled analytics rule. Runs every hour over the last hour (a rolling hour, no clock bins).
+// AgentBoundary_CL is a custom table fed by a data collection rule from the agents' audit events.
+// The DCR declares its columns: TimeGenerated, EventType, Agent, Active, Requested, Resource.
+AgentBoundary_CL
+| where TimeGenerated > ago(1h)
+| where EventType == "boundary_violation"
+| summarize violations = count(), resources = make_set(Resource, 50), last_seen = max(TimeGenerated) by Active, Agent
+| where violations > 10
+| project last_seen, tenant = Active, agent = Agent, violations, resources

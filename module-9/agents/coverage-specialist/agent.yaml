@@ -1,0 +1,14 @@
+# Coverage position, clauses and deductible for a claim
+name: coverage-specialist
+version: "1.4.0"
+owner: claims-specialists
+image: acrlarkspur.azurecr.io/coverage-specialist
+container_app: coverage-specialist
+depends_on:
+  claims-tools: "1.x"
+contract: contracts/coverage-specialist/1.4.0.json
+eval:
+  set: evals/coverage-specialist.jsonl
+  quality_metric: coverage_accuracy
+  floor: 0.9
+slo_ms: 900

@@ -1,0 +1,41 @@
+{
+ "schemaId": "azureMonitorCommonAlertSchema",
+ "data": {
+  "essentials": {
+   "alertId": "/subscriptions/0000/providers/Microsoft.AlertsManagement/alerts/bi-specialist-p95",
+   "alertRule": "bi-specialist-p95",
+   "severity": "Sev1",
+   "signalType": "Metric",
+   "monitorCondition": "Fired",
+   "monitoringService": "Platform",
+   "alertTargetIDs": [
+    "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.App/containerApps/bi-specialist"
+   ],
+   "configurationItems": [
+    "bi-specialist"
+   ],
+   "firedDateTime": "2026-10-07T09:42:37Z",
+   "description": "p95_ms above threshold"
+  },
+  "alertContext": {
+   "conditionType": "SingleResourceMultipleMetricCriteria",
+   "condition": {
+    "windowSize": "PT15M",
+    "allOf": [
+     {
+      "metricName": "p95_ms",
+      "metricNamespace": "Larkspur/Agents",
+      "operator": "GreaterThan",
+      "threshold": 1350,
+      "timeAggregation": "Average",
+      "metricValue": 1610
+     }
+    ]
+   }
+  },
+  "customProperties": {
+   "agent": "bi-specialist",
+   "environment": "production"
+  }
+ }
+}

@@ -1,0 +1,162 @@
+[
+ {
+  "name": "allow-bi-specialist-claims-tools",
+  "source": "bi-specialist",
+  "destination": "claims-tools",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-bi-specialist-foundry",
+  "source": "bi-specialist",
+  "destination": "foundry",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-claims-assessor-bi-specialist",
+  "source": "claims-assessor",
+  "destination": "bi-specialist",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-claims-assessor-compliance-supervisor",
+  "source": "claims-assessor",
+  "destination": "compliance-supervisor",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-claims-assessor-cosmos-claims",
+  "source": "claims-assessor",
+  "destination": "cosmos-claims",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-claims-assessor-coverage-specialist",
+  "source": "claims-assessor",
+  "destination": "coverage-specialist",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-claims-assessor-damage-specialist",
+  "source": "claims-assessor",
+  "destination": "damage-specialist",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-claims-assessor-foundry",
+  "source": "claims-assessor",
+  "destination": "foundry",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-claims-assessor-fraud-specialist",
+  "source": "claims-assessor",
+  "destination": "fraud-specialist",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-claims-intake-claims-assessor",
+  "source": "claims-intake",
+  "destination": "claims-assessor",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-claims-intake-foundry",
+  "source": "claims-intake",
+  "destination": "foundry",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-claims-tools-cosmos-policyholders",
+  "source": "claims-tools",
+  "destination": "cosmos-policyholders",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-claims-tools-key-vault",
+  "source": "claims-tools",
+  "destination": "key-vault",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-compliance-supervisor-cosmos-claims",
+  "source": "compliance-supervisor",
+  "destination": "cosmos-claims",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-compliance-supervisor-foundry",
+  "source": "compliance-supervisor",
+  "destination": "foundry",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-coverage-specialist-claims-tools",
+  "source": "coverage-specialist",
+  "destination": "claims-tools",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-coverage-specialist-foundry",
+  "source": "coverage-specialist",
+  "destination": "foundry",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-damage-specialist-claims-tools",
+  "source": "damage-specialist",
+  "destination": "claims-tools",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-damage-specialist-foundry",
+  "source": "damage-specialist",
+  "destination": "foundry",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-fraud-specialist-claims-tools",
+  "source": "fraud-specialist",
+  "destination": "claims-tools",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-fraud-specialist-foundry",
+  "source": "fraud-specialist",
+  "destination": "foundry",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "allow-internet-claims-intake",
+  "source": "internet",
+  "destination": "claims-intake",
+  "port": 443,
+  "action": "Allow"
+ },
+ {
+  "name": "deny-all",
+  "source": "*",
+  "destination": "*",
+  "action": "Deny"
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "id": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.DocumentDB/databaseAccounts/cos-lk-prod/sqlRoleAssignments/0000",
+  "principalType": "ServicePrincipal",
+  "principalName": "id-claims-tools",
+  "scope": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.DocumentDB/databaseAccounts/cos-lk-prod/dbs/larkspur/colls/policyholders",
+  "roleDefinitionName": "Cosmos DB Built-in Data Reader"
+ },
+ {
+  "id": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.KeyVault/vaults/kv-lk-prod/providers/Microsoft.Authorization/roleAssignments/0001",
+  "principalType": "ServicePrincipal",
+  "principalName": "id-claims-tools",
+  "scope": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.KeyVault/vaults/kv-lk-prod",
+  "roleDefinitionName": "Key Vault Secrets User"
+ },
+ {
+  "id": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod/providers/Microsoft.Authorization/roleAssignments/0002",
+  "principalType": "ServicePrincipal",
+  "principalName": "id-coverage-specialist",
+  "scope": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod",
+  "roleDefinitionName": "Foundry User"
+ },
+ {
+  "id": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod/providers/Microsoft.Authorization/roleAssignments/0003",
+  "principalType": "ServicePrincipal",
+  "principalName": "id-damage-specialist",
+  "scope": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod",
+  "roleDefinitionName": "Foundry User"
+ },
+ {
+  "id": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod/providers/Microsoft.Authorization/roleAssignments/0004",
+  "principalType": "ServicePrincipal",
+  "principalName": "id-fraud-specialist",
+  "scope": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod",
+  "roleDefinitionName": "Foundry User"
+ },
+ {
+  "id": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.DocumentDB/databaseAccounts/cos-lk-prod/sqlRoleAssignments/0005",
+  "principalType": "ServicePrincipal",
+  "principalName": "id-claims-assessor",
+  "scope": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.DocumentDB/databaseAccounts/cos-lk-prod/dbs/larkspur/colls/claims",
+  "roleDefinitionName": "Cosmos DB Built-in Data Contributor"
+ },
+ {
+  "id": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod/providers/Microsoft.Authorization/roleAssignments/0006",
+  "principalType": "ServicePrincipal",
+  "principalName": "id-claims-assessor",
+  "scope": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod",
+  "roleDefinitionName": "Foundry User"
+ },
+ {
+  "id": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.DocumentDB/databaseAccounts/cos-lk-prod/sqlRoleAssignments/0007",
+  "principalType": "ServicePrincipal",
+  "principalName": "id-compliance-supervisor",
+  "scope": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.DocumentDB/databaseAccounts/cos-lk-prod/dbs/larkspur/colls/claims",
+  "roleDefinitionName": "Cosmos DB Built-in Data Reader"
+ },
+ {
+  "id": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod/providers/Microsoft.Authorization/roleAssignments/0008",
+  "principalType": "ServicePrincipal",
+  "principalName": "id-compliance-supervisor",
+  "scope": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod",
+  "roleDefinitionName": "Foundry User"
+ },
+ {
+  "id": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod/providers/Microsoft.Authorization/roleAssignments/0009",
+  "principalType": "ServicePrincipal",
+  "principalName": "id-claims-intake",
+  "scope": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod",
+  "roleDefinitionName": "Foundry User"
+ },
+ {
+  "id": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.KeyVault/vaults/kv-lk-prod/providers/Microsoft.Authorization/roleAssignments/0010",
+  "principalType": "ServicePrincipal",
+  "principalName": "id-claims-intake",
+  "scope": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.KeyVault/vaults/kv-lk-prod",
+  "roleDefinitionName": "Key Vault Crypto Service Encryption User"
+ },
+ {
+  "id": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.DocumentDB/databaseAccounts/cos-lk-prod/sqlRoleAssignments/0011",
+  "principalType": "ServicePrincipal",
+  "principalName": "id-fraud-specialist",
+  "scope": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.DocumentDB/databaseAccounts/cos-lk-prod/dbs/larkspur/colls/claims",
+  "roleDefinitionName": "Cosmos DB Built-in Data Contributor"
+ },
+ {
+  "id": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.Authorization/roleAssignments/0012",
+  "principalType": "ServicePrincipal",
+  "principalName": "id-lk-agents",
+  "scope": "/subscriptions/0000/resourceGroups/rg-ai500-prod",
+  "roleDefinitionName": "Contributor"
+ },
+ {
+  "id": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod/providers/Microsoft.Authorization/roleAssignments/0013",
+  "principalType": "ServicePrincipal",
+  "principalName": "id-damage-specialist",
+  "scope": "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod",
+  "roleDefinitionName": "Foundry User"
+ }
+]

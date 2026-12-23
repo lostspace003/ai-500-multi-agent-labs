@@ -1,0 +1,54 @@
+# Reusable: one agent, one environment. Called by every job in agents.yml.
+# Pull requests run the checks only; a dependant (redeploy false) is re-tested, not rebuilt or redeployed.
+name: agent-deploy
+on:
+  workflow_call:
+    inputs:
+      agent: {type: string, required: true}
+      version: {type: string, required: true}
+      eval_set: {type: string, required: true}
+      environment: {type: string, required: false, default: ""}
+      redeploy: {type: boolean, required: false, default: true}
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.environment || 'staging' }}
+    concurrency: deploy-${{ inputs.agent }}-${{ inputs.environment || 'staging' }}
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: Workflow matches the manifests
+        run: python section-3/generate.py --check
+      - name: Contract against production
+        run: python section-2/contracts.py ${{ inputs.agent }} ${{ inputs.version }}
+      - name: Environments are isolated
+        run: python section-5/environments.py
+      - name: Azure login (OIDC, no secret)
+        uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Build the image in Container Registry
+        if: inputs.redeploy && github.event_name != 'pull_request'
+        run: >
+          az acr build --registry ${{ vars.ACR_NAME }}
+          --image ${{ inputs.agent }}:${{ inputs.version }}-${{ github.sha }} agents/${{ inputs.agent }}
+      - name: Evaluate
+        # The Module 5 harness (azure-ai-evaluation evaluate()) on the agent's eval set; fails under the manifest floor.
+        run: echo "evaluate ${{ inputs.eval_set }} against the floor in agents/${{ inputs.agent }}/agent.yaml"
+      - name: New revision, no traffic yet
+        if: inputs.redeploy && github.event_name != 'pull_request'
+        run: >
+          az containerapp update --name ${{ inputs.agent }} --resource-group ${{ vars.AZURE_RESOURCE_GROUP }}
+          --image ${{ vars.ACR_NAME }}.azurecr.io/${{ inputs.agent }}:${{ inputs.version }}-${{ github.sha }}
+          --revision-suffix "v$(echo '${{ inputs.version }}' | tr . -)-r${{ github.run_number }}"
+      - name: Canary (production only)
+        if: inputs.redeploy && github.event_name != 'pull_request' && inputs.environment == 'production'
+        run: python section-4/canary.py ${{ inputs.agent }} ${{ inputs.version }}
+        env: {APPLY: "1"}

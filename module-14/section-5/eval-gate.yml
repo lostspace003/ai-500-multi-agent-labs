@@ -1,0 +1,28 @@
+# Part 5: the GitHub Actions job that runs the claim-level evaluation and the gate before any release (Module 9 pipeline).
+name: claim-evaluation
+on:
+  pull_request:
+    paths: ["agents/**", "prompts/**", "manifests/**"]
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r labs/module-14/requirements.txt
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Build the 400 synthetic cases
+        run: python labs/module-14/section-3/synthetic.py
+      - name: Run 400 synthetic and 120 historical cases against staging
+        run: python tools/run_eval.py --cases labs/module-14/runs/synthetic-400.jsonl --historical data/historical --out labs/module-14/results.csv
+      - name: Gate on the gold baseline
+        run: python labs/module-14/section-5/gate.py results.csv   # gate.py reads paths from labs/module-14

@@ -1,0 +1,4 @@
+incident,date,diagnosis,minutes_to_restore
+INC-0288,2026-05-14,payment gateway timeout,47
+INC-0341,2026-07-30,payment gateway timeout,44
+INC-0398,2026-10-02,payment gateway timeout,45

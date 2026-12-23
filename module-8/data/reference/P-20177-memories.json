@@ -1,0 +1,51 @@
+[
+ {
+  "id": "P-20177-0001",
+  "policyholder_id": "P-20177",
+  "type": "history",
+  "subject": "claims",
+  "text": "Theft claim CLM-70022: Seat Leon HB-EA 2177 stolen in Bremen-Findorff, settled EUR 18,400",
+  "importance": 7,
+  "observed_at": "2025-08-19",
+  "source": "2025-08-19-session.json",
+  "status": "active",
+  "superseded_by": null,
+  "legal_hold": true
+ },
+ {
+  "id": "P-20177-0002",
+  "policyholder_id": "P-20177",
+  "type": "preference",
+  "subject": "contact",
+  "text": "Prefers phone calls; often on the road",
+  "importance": 6,
+  "observed_at": "2025-08-19",
+  "source": "2025-08-19-session.json",
+  "status": "active",
+  "superseded_by": null
+ },
+ {
+  "id": "P-20177-0003",
+  "policyholder_id": "P-20177",
+  "type": "fact",
+  "subject": "address",
+  "text": "Lives in Bremen-Findorff",
+  "importance": 6,
+  "observed_at": "2025-08-19",
+  "source": "2025-08-19-session.json",
+  "status": "active",
+  "superseded_by": null
+ },
+ {
+  "id": "P-20177-0004",
+  "policyholder_id": "P-20177",
+  "type": "history",
+  "subject": "claims",
+  "text": "Sent both keys by registered post, RR 4410 2213 9DE",
+  "importance": 4,
+  "observed_at": "2025-09-02",
+  "source": "2025-09-02-email.eml",
+  "status": "active",
+  "superseded_by": null
+ }
+]

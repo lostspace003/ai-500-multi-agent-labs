@@ -1,0 +1,8 @@
+--pre
+azure-ai-projects>=2.0.0
+azure-identity>=1.19.0
+azure-search-documents>=12.0.0
+openai>=1.60
+pypdf>=5.0
+numpy>=1.26
+python-dotenv>=1.0

@@ -1,0 +1,10 @@
+# Part 4: context budget per agent (input tokens), and how history is kept.
+budgets:
+  claims-intake: 3000
+  coverage-specialist: 4000
+  damage-specialist: 3000
+  bi-specialist: 4000
+  fraud-specialist: 2500
+  claims-assessor: 6000
+window_turns: 4                # last N turns verbatim
+keep_always: [decision, amount, deadline, complaint]   # older turns kept when they carry one of these

@@ -1,0 +1,86 @@
+[
+  {
+    "name": "policy_reader",
+    "capability": "coverage position, policy section, deductible",
+    "inputs": [
+      "claim",
+      "policy"
+    ],
+    "outputs": [
+      "covered",
+      "section",
+      "deductible_eur"
+    ],
+    "latency_s": 2,
+    "tokens": 400
+  },
+  {
+    "name": "damage_assessor",
+    "capability": "damage items matched to quotes, repair weeks",
+    "inputs": [
+      "claim"
+    ],
+    "outputs": [
+      "items",
+      "repair_weeks",
+      "damage_eur"
+    ],
+    "latency_s": 4,
+    "tokens": 900
+  },
+  {
+    "name": "bi_analyst",
+    "capability": "business interruption: weeks lost, gross profit, ICOW",
+    "inputs": [
+      "damage.repair_weeks",
+      "policy.indemnity_months",
+      "currency"
+    ],
+    "outputs": [
+      "bi_eur",
+      "weeks"
+    ],
+    "latency_s": 6,
+    "tokens": 1200
+  },
+  {
+    "name": "fraud_screener",
+    "capability": "fraud red flags with evidence",
+    "inputs": [
+      "claim"
+    ],
+    "outputs": [
+      "flags"
+    ],
+    "latency_s": 3,
+    "tokens": 600
+  },
+  {
+    "name": "reserve_writer",
+    "capability": "the reserve note for the desk",
+    "inputs": [
+      "policy_reader",
+      "damage_assessor",
+      "bi_analyst?"
+    ],
+    "outputs": [
+      "reserve_eur",
+      "note"
+    ],
+    "latency_s": 3,
+    "tokens": 500
+  },
+  {
+    "name": "hazmat_assessor",
+    "capability": "hazardous materials: removal scope, licensed contractor, weeks added, cost",
+    "inputs": [
+      "claim"
+    ],
+    "outputs": [
+      "hazmat_eur",
+      "weeks_added"
+    ],
+    "latency_s": 4,
+    "tokens": 700
+  }
+]

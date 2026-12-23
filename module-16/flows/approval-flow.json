@@ -1,0 +1,86 @@
+{
+  "definition": {
+    "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+    "contentVersion": "1.0.0.0",
+    "triggers": {
+      "manual": {
+        "type": "Request",
+        "kind": "Http",
+        "inputs": {
+          "schema": {
+            "type": "object",
+            "properties": {
+              "approval_id": {
+                "type": "string"
+              },
+              "card": {
+                "type": "object"
+              },
+              "reviewers": {
+                "type": "string"
+              },
+              "callback_url": {
+                "type": "string"
+              },
+              "due": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "actions": {
+      "Post_card_and_wait": {
+        "type": "OpenApiConnectionWebhook",
+        "inputs": {
+          "host": {
+            "connectionName": "shared_teams",
+            "operationId": "PostCardAndWaitForResponse",
+            "apiId": "/providers/Microsoft.PowerApps/apis/shared_teams"
+          },
+          "parameters": {
+            "poster": "Flow bot",
+            "location": "Channel",
+            "body/recipient/groupId": "@parameters('claimsTeamId')",
+            "body/recipient/channelId": "@parameters('approvalsChannelId')",
+            "body/messageBody": "@{string(triggerBody()?['card'])}",
+            "body/updateMessage": "Thank you, recorded."
+          }
+        },
+        "limit": {
+          "timeout": "PT24H"
+        }
+      },
+      "Return_decision": {
+        "runAfter": {
+          "Post_card_and_wait": [
+            "Succeeded",
+            "TimedOut"
+          ]
+        },
+        "type": "Http",
+        "inputs": {
+          "method": "POST",
+          "uri": "@triggerBody()?['callback_url']",
+          "body": {
+            "approval_id": "@triggerBody()?['approval_id']",
+            "decision": "@{coalesce(body('Post_card_and_wait')?['data']?['decision'], 'timeout')}",
+            "reason_code": "@body('Post_card_and_wait')?['data']?['reason_code']",
+            "comment": "@body('Post_card_and_wait')?['data']?['comment']",
+            "reviewer": "@body('Post_card_and_wait')?['responder']?['email']",
+            "decided_at": "@utcNow()"
+          }
+        }
+      }
+    },
+    "parameters": {
+      "claimsTeamId": {
+        "type": "String"
+      },
+      "approvalsChannelId": {
+        "type": "String"
+      }
+    }
+  }
+}

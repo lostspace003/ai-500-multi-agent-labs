@@ -1,0 +1,6 @@
+id,action,owner,due,status
+A1,Pin amount format in the damage-specialist output schema (number with dot),Priya Raman,2026-11-19,done
+A2,Add a contract test for payment amounts to the Module 9 pipeline,Jonas Weber,2026-11-26,done
+A3,Shorten the claim-completion alert window from 60 to 10 minutes,Daniel Hoff,2026-11-19,done
+A4,Add replay of 20 Nordwest snapshots to the Module 14 gate,Priya Raman,2026-12-03,open
+A5,Runbook RB-09: roll back an agent when AMOUNT_FORMAT errors exceed 20 in 5 minutes,Jonas Weber,2026-12-10,open

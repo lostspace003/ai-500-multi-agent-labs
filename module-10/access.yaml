@@ -1,0 +1,50 @@
+# The intended access: one identity per agent, roles on resources, data-plane only.
+agents:
+  claims-tools:
+    identity: id-claims-tools
+    roles:
+      - scope: "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.DocumentDB/databaseAccounts/cos-lk-prod/dbs/larkspur/colls/policyholders"
+        role: "Cosmos DB Built-in Data Reader"
+      - scope: "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.KeyVault/vaults/kv-lk-prod"
+        role: "Key Vault Secrets User"
+  coverage-specialist:
+    identity: id-coverage-specialist
+    roles:
+      - scope: "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod"
+        role: "Foundry User"
+  damage-specialist:
+    identity: id-damage-specialist
+    roles:
+      - scope: "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod"
+        role: "Foundry User"
+  bi-specialist:
+    identity: id-damage-specialist   # shared by mistake: see Part 1
+    roles:
+      - scope: "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod"
+        role: "Foundry User"
+  fraud-specialist:
+    identity: id-fraud-specialist
+    roles:
+      - scope: "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod"
+        role: "Foundry User"
+  claims-assessor:
+    identity: id-claims-assessor
+    roles:
+      - scope: "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.DocumentDB/databaseAccounts/cos-lk-prod/dbs/larkspur/colls/claims"
+        role: "Cosmos DB Built-in Data Contributor"
+      - scope: "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod"
+        role: "Foundry User"
+  compliance-supervisor:
+    identity: id-compliance-supervisor
+    roles:
+      - scope: "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.DocumentDB/databaseAccounts/cos-lk-prod/dbs/larkspur/colls/claims"
+        role: "Cosmos DB Built-in Data Reader"
+      - scope: "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod"
+        role: "Foundry User"
+  claims-intake:
+    identity: id-claims-intake
+    roles:
+      - scope: "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.CognitiveServices/accounts/aif-lk-prod"
+        role: "Foundry User"
+      - scope: "/subscriptions/0000/resourceGroups/rg-ai500-prod/providers/Microsoft.KeyVault/vaults/kv-lk-prod"
+        role: "Key Vault Crypto Service Encryption User"

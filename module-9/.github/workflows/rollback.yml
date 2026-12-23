@@ -1,0 +1,37 @@
+# Started by an Azure Monitor action group (repository_dispatch, type agent-alert) or by hand with an alert file.
+name: rollback
+on:
+  repository_dispatch:
+    types: [agent-alert]
+  workflow_dispatch:
+    inputs:
+      alert: {description: "path to an alert JSON in the repo", required: true, default: "data/alerts/damage-schema.json"}
+jobs:
+  rollback:
+    runs-on: ubuntu-latest
+    # Its own environment: no wait timer, no reviewers, so a rollback starts at once.
+    environment: production-rollback
+    permissions:
+      id-token: write
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Alert payload
+        run: |
+          if [ "${{ github.event_name }}" = "repository_dispatch" ]; then
+            echo '${{ toJSON(github.event.client_payload) }}' > alert.json
+          else cp "${{ inputs.alert }}" alert.json; fi
+      - name: Plan and run the rollback
+        run: python section-6/rollback.py alert.json
+        env:
+          APPLY: "1"
+          GH_TOKEN: ${{ github.token }}

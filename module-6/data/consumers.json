@@ -1,0 +1,77 @@
+{
+ "claims-intake": {
+  "get_repair_quote": "1.0.0",
+  "get_policy_wording": "1.1.0"
+ },
+ "motor-desk": {
+  "get_repair_quote": "1.0.0",
+  "get_policy_wording": "1.1.0"
+ },
+ "liability-desk": {
+  "get_repair_quote": "1.0.0",
+  "get_policy_wording": "1.1.0"
+ },
+ "coverage-specialist": {
+  "get_repair_quote": "1.0.0",
+  "get_policy_wording": "1.1.0"
+ },
+ "damage-specialist": {
+  "get_repair_quote": "1.0.0",
+  "get_policy_wording": "1.1.0"
+ },
+ "fraud-specialist": {
+  "get_repair_quote": "1.0.0",
+  "get_policy_wording": "1.1.0"
+ },
+ "compliance-supervisor": {
+  "get_repair_quote": "1.0.0",
+  "get_policy_wording": "1.1.0"
+ },
+ "claims-planner": {
+  "get_repair_quote": "1.0.0",
+  "get_policy_wording": "1.1.0"
+ },
+ "repair-network-agent": {
+  "get_repair_quote": "1.0.0",
+  "get_policy_wording": "1.1.0"
+ },
+ "rental-partner-agent": {
+  "get_repair_quote": "1.0.0",
+  "get_policy_wording": "1.1.0"
+ },
+ "hansa-broker-agent": {
+  "get_repair_quote": "1.0.0",
+  "get_policy_wording": "1.1.0"
+ },
+ "nordwest-broker-agent": {
+  "get_repair_quote": "1.0.0",
+  "get_policy_wording": "1.1.0"
+ },
+ "inspection-scheduler": {
+  "get_repair_quote": "1.0.0",
+  "get_policy_wording": "1.1.0"
+ },
+ "reserve-reviewer": {
+  "get_repair_quote": "1.0.0",
+  "get_policy_wording": "1.1.0"
+ },
+ "audit-reporter": {
+  "get_repair_quote": "1.0.0",
+  "get_policy_wording": "1.1.0"
+ },
+ "claims-assessor": {
+  "get_repair_quote": "1.1.0",
+  "get_policy_wording": "1.1.0",
+  "lookup_policyholder": "1.1.0"
+ },
+ "property-desk": {
+  "get_repair_quote": "1.1.0",
+  "get_policy_wording": "1.1.0",
+  "lookup_policyholder": "1.1.0"
+ },
+ "bi-specialist": {
+  "get_repair_quote": "1.1.0",
+  "get_policy_wording": "1.1.0",
+  "lookup_policyholder": "1.1.0"
+ }
+}

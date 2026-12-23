@@ -1,0 +1,5 @@
+stage_percent,hours,requests,quality,eval_score,error_rate,p95_ms,task_success
+5,24,1180,0.69,0.86,0.003,410,0.97
+25,4,0,,,,,
+50,4,0,,,,,
+100,0,0,,,,,

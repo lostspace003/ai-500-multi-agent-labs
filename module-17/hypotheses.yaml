@@ -1,0 +1,6 @@
+# Part 2: hypotheses, tested in this order. Each names the evidence that would confirm or rule it out.
+- {id: model, question: "Did the model or its version change?", evidence: snapshots.model_version}
+- {id: prompt, question: "Did a prompt change?", evidence: changes.prompt}
+- {id: tool, question: "Did a tool or downstream API change or fail?", evidence: logs.error}
+- {id: orchestration, question: "Did routing or hand-overs change?", evidence: changes.agent}
+- {id: config, question: "Did configuration change?", evidence: changes.config}

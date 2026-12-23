@@ -1,0 +1,19 @@
+{
+ "agent": "fraud-specialist",
+ "version": "1.6.2",
+ "tools": {},
+ "input": {
+  "$ref": "handoff.json"
+ },
+ "output": {
+  "type": "object",
+  "properties": {
+   "result": {
+    "type": "object"
+   }
+  },
+  "required": [
+   "result"
+  ]
+ }
+}

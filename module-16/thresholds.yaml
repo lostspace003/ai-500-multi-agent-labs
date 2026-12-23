@@ -1,0 +1,10 @@
+# Part 1: when an agent action needs a person. Transcribed from the claims authority matrix
+# (data/policies/authority-matrix.pdf, version 3, valid from 1 October 2026).
+auto_limit_eur: 5000          # payouts up to this amount may run without review
+senior_over_eur: 25000        # above this a senior handler decides
+bulk_claims: 10               # an action touching more than 10 claims goes to a senior handler
+min_confidence: 0.85
+always_review:
+  - policy_exception          # any exception to the wording, whatever the confidence
+  - not_reversible            # declines and closures with a payment cannot simply be undone
+  - ambiguous                 # documents contradict each other

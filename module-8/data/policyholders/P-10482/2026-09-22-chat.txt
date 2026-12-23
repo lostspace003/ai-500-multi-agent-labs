@@ -1,0 +1,10 @@
+Larkspur Mutual · web chat · 2026-09-22 08:17 · policy MT-40817 · policyholder P-10482 (identified: policy, date of birth, one-time code by SMS)
+
+08:17 Jonas: Someone drove into the back of my car this morning at the lights on Harburger Ring. The other driver admitted it, we exchanged details.
+08:18 Assistant: I am sorry. Is anyone hurt?
+08:18 Jonas: No, just the bumper and the boot lid. The car still drives.
+08:19 Assistant: I have opened claim CLM-77503 for a rear-end collision on 22 September. Which workshop would you like for the body work?
+08:20 Jonas: Karosserie Brandt in Harburg, it is round the corner from my new flat. Not the glass people from last time.
+08:21 Assistant: Noted: Karosserie Brandt, Harburg. Will you need a rental car while it is repaired?
+08:21 Jonas: Yes, but it must be an automatic. The weather on the motorway was awful by the way.
+08:22 Assistant: An automatic rental car, noted. We will confirm everything in writing.

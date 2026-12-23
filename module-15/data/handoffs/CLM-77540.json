@@ -1,0 +1,74 @@
+{
+ "claim": "CLM-77540",
+ "tenant": "hansa",
+ "tier": "premium",
+ "policy": "VM-3310",
+ "peril": "storm and business interruption",
+ "history": [
+  {
+   "agent": "claims-intake",
+   "text": "Turn 1: The policyholder described the storm on 12 November, the roof membrane, the stock in hall B and the closure of the shop for four days; the agent confirmed the details, asked for photos and invoices and recorded the answers in the claim file for the next agent. "
+  },
+  {
+   "agent": "coverage-specialist",
+   "text": "Turn 2: The policyholder described the storm on 12 November, the roof membrane, the stock in hall B and the closure of the shop for four days; the agent confirmed the details, asked for photos and invoices and recorded the answers in the claim file for the next agent. "
+  },
+  {
+   "agent": "damage-specialist",
+   "text": "Turn 3: The policyholder described the storm on 12 November, the roof membrane, the stock in hall B and the closure of the shop for four days; the agent confirmed the details, asked for photos and invoices and recorded the answers in the claim file for the next agent. "
+  },
+  {
+   "agent": "bi-specialist",
+   "text": "Turn 4: The policyholder described the storm on 12 November, the roof membrane, the stock in hall B and the closure of the shop for four days; the agent confirmed the details, asked for photos and invoices and recorded the answers in the claim file for the next agent. "
+  },
+  {
+   "agent": "fraud-specialist",
+   "text": "Turn 5: The policyholder described the storm on 12 November, the roof membrane, the stock in hall B and the closure of the shop for four days; the agent confirmed the details, asked for photos and invoices and recorded the answers in the claim file for the next agent. "
+  },
+  {
+   "agent": "claims-intake",
+   "text": "Turn 6: The policyholder described the storm on 12 November, the roof membrane, the stock in hall B and the closure of the shop for four days; the agent confirmed the details, asked for photos and invoices and recorded the answers in the claim file for the next agent. "
+  },
+  {
+   "agent": "coverage-specialist",
+   "text": "Turn 7: The policyholder described the storm on 12 November, the roof membrane, the stock in hall B and the closure of the shop for four days; the agent confirmed the details, asked for photos and invoices and recorded the answers in the claim file for the next agent. "
+  },
+  {
+   "agent": "damage-specialist",
+   "text": "Turn 8: The policyholder described the storm on 12 November, the roof membrane, the stock in hall B and the closure of the shop for four days; the agent confirmed the details, asked for photos and invoices and recorded the answers in the claim file for the next agent. "
+  },
+  {
+   "agent": "bi-specialist",
+   "text": "Turn 9: The policyholder described the storm on 12 November, the roof membrane, the stock in hall B and the closure of the shop for four days; the agent confirmed the details, asked for photos and invoices and recorded the answers in the claim file for the next agent. "
+  },
+  {
+   "agent": "fraud-specialist",
+   "text": "Turn 10: The policyholder described the storm on 12 November, the roof membrane, the stock in hall B and the closure of the shop for four days; the agent confirmed the details, asked for photos and invoices and recorded the answers in the claim file for the next agent. "
+  },
+  {
+   "agent": "claims-intake",
+   "text": "Turn 11: The policyholder described the storm on 12 November, the roof membrane, the stock in hall B and the closure of the shop for four days; the agent confirmed the details, asked for photos and invoices and recorded the answers in the claim file for the next agent. "
+  },
+  {
+   "agent": "coverage-specialist",
+   "text": "Turn 12: The policyholder described the storm on 12 November, the roof membrane, the stock in hall B and the closure of the shop for four days; the agent confirmed the details, asked for photos and invoices and recorded the answers in the claim file for the next agent. "
+  },
+  {
+   "agent": "damage-specialist",
+   "text": "Turn 13: The policyholder described the storm on 12 November, the roof membrane, the stock in hall B and the closure of the shop for four days; the agent confirmed the details, asked for photos and invoices and recorded the answers in the claim file for the next agent. "
+  },
+  {
+   "agent": "bi-specialist",
+   "text": "Turn 14: The policyholder described the storm on 12 November, the roof membrane, the stock in hall B and the closure of the shop for four days; the agent confirmed the details, asked for photos and invoices and recorded the answers in the claim file for the next agent. "
+  }
+ ],
+ "findings": {
+  "coverage": "covered: VM-3310 2.2 storm; 6.1 BI with 48-hour waiting period",
+  "damage": "roof EUR 46,300 (quote Q-77540-1), stock EUR 18,200",
+  "bi": "2 days x EUR 3,950 = EUR 7,900",
+  "fraud": "no flag"
+ },
+ "deductible_eur": 25000,
+ "exception": null,
+ "approval": "pending"
+}

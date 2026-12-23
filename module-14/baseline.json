@@ -1,0 +1,18 @@
+{
+ "version": "2.4.0",
+ "cases": 500,
+ "system": {
+  "task_completion": 0.83,
+  "goal_achievement": 7.8414,
+  "journey_coherence": 8.2814,
+  "resolution": 0.782,
+  "reopen": 0.082,
+  "escalation": 0.22
+ },
+ "interaction": {
+  "glass": 0.95,
+  "motor": 0.8928571428571429,
+  "storm": 0.8,
+  "complex": 0.6666666666666666
+ }
+}

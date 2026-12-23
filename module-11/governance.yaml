@@ -1,0 +1,12 @@
+# Part 6: the monthly review board and who may do what with a consequential decision.
+board:
+  - {role: claims operations, member: m.ruiz}
+  - {role: compliance, member: s.okafor}
+  - {role: legal, member: d.brandt}
+  - {role: data science, member: l.chen}
+cadence: monthly, first Tuesday
+inputs: [false positives, false negatives, bias indicators (Part 2), explanation scores (1-5), residency violations (Part 5), PII findings (Part 4)]
+raci:
+  fraud_rule_change: {recommends: data science, reviews: compliance, approves: claims operations, informed: legal}
+  threshold_change: {recommends: data science, reviews: compliance, approves: claims operations, informed: legal}
+  new_data_source: {recommends: data science, reviews: legal, approves: compliance, informed: claims operations}

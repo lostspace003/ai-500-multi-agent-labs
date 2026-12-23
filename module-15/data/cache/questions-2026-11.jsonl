@@ -1,0 +1,400 @@
+{"at":"2026-11-10T08:00:00Z","tenant":"hansa","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T09:00:00Z","tenant":"nordwest","text":"What is the status of claim CLM-77091?","intent":"status","deps":"claim:CLM-77091"}
+{"at":"2026-11-10T10:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-10T11:00:00Z","tenant":"hansa","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T12:00:00Z","tenant":"nordwest","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T13:00:00Z","tenant":"direct","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-10T14:00:00Z","tenant":"hansa","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-10T15:00:00Z","tenant":"nordwest","text":"Where is my claim CLM-77368?","intent":"status","deps":"claim:CLM-77368"}
+{"at":"2026-11-10T16:00:00Z","tenant":"direct","text":"Has my claim CLM-77364 been paid yet?","intent":"status","deps":"claim:CLM-77364"}
+{"at":"2026-11-10T17:00:00Z","tenant":"hansa","text":"When will CLM-77298 be paid?","intent":"status","deps":"claim:CLM-77298"}
+{"at":"2026-11-10T08:00:00Z","tenant":"nordwest","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-10T09:00:00Z","tenant":"direct","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T10:00:00Z","tenant":"hansa","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-10T11:00:00Z","tenant":"nordwest","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T12:00:00Z","tenant":"direct","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-10T13:00:00Z","tenant":"hansa","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-10T14:00:00Z","tenant":"nordwest","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T15:00:00Z","tenant":"direct","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-10T16:00:00Z","tenant":"hansa","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-10T17:00:00Z","tenant":"nordwest","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T08:00:00Z","tenant":"direct","text":"What is the status of claim CLM-77168?","intent":"status","deps":"claim:CLM-77168"}
+{"at":"2026-11-10T09:00:00Z","tenant":"hansa","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T10:00:00Z","tenant":"nordwest","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T11:00:00Z","tenant":"direct","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T12:00:00Z","tenant":"hansa","text":"What is the status of claim CLM-77334?","intent":"status","deps":"claim:CLM-77334"}
+{"at":"2026-11-10T13:00:00Z","tenant":"nordwest","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T14:00:00Z","tenant":"direct","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-10T15:00:00Z","tenant":"hansa","text":"Where is my claim CLM-77381?","intent":"status","deps":"claim:CLM-77381"}
+{"at":"2026-11-10T16:00:00Z","tenant":"nordwest","text":"Where is my claim CLM-77594?","intent":"status","deps":"claim:CLM-77594"}
+{"at":"2026-11-10T17:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-10T08:00:00Z","tenant":"hansa","text":"Has my claim CLM-77023 been paid yet?","intent":"status","deps":"claim:CLM-77023"}
+{"at":"2026-11-10T09:00:00Z","tenant":"nordwest","text":"What is the status of claim CLM-77310?","intent":"status","deps":"claim:CLM-77310"}
+{"at":"2026-11-10T10:00:00Z","tenant":"direct","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T11:00:00Z","tenant":"hansa","text":"Has my claim CLM-77033 been paid yet?","intent":"status","deps":"claim:CLM-77033"}
+{"at":"2026-11-10T12:00:00Z","tenant":"nordwest","text":"What is the status of claim CLM-77421?","intent":"status","deps":"claim:CLM-77421"}
+{"at":"2026-11-10T13:00:00Z","tenant":"direct","text":"What is the status of claim CLM-77241?","intent":"status","deps":"claim:CLM-77241"}
+{"at":"2026-11-10T14:00:00Z","tenant":"hansa","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-10T15:00:00Z","tenant":"nordwest","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T16:00:00Z","tenant":"direct","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-10T17:00:00Z","tenant":"hansa","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T08:00:00Z","tenant":"nordwest","text":"What is the status of claim CLM-77207?","intent":"status","deps":"claim:CLM-77207"}
+{"at":"2026-11-10T09:00:00Z","tenant":"direct","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T10:00:00Z","tenant":"hansa","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T11:00:00Z","tenant":"nordwest","text":"Where is my claim CLM-77045?","intent":"status","deps":"claim:CLM-77045"}
+{"at":"2026-11-10T12:00:00Z","tenant":"direct","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T13:00:00Z","tenant":"hansa","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-10T14:00:00Z","tenant":"nordwest","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T15:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-10T16:00:00Z","tenant":"hansa","text":"Where is my claim CLM-77024?","intent":"status","deps":"claim:CLM-77024"}
+{"at":"2026-11-10T17:00:00Z","tenant":"nordwest","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T08:00:00Z","tenant":"direct","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T09:00:00Z","tenant":"hansa","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T10:00:00Z","tenant":"nordwest","text":"What is the status of claim CLM-77192?","intent":"status","deps":"claim:CLM-77192"}
+{"at":"2026-11-10T11:00:00Z","tenant":"direct","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T12:00:00Z","tenant":"hansa","text":"What is the status of claim CLM-77002?","intent":"status","deps":"claim:CLM-77002"}
+{"at":"2026-11-10T13:00:00Z","tenant":"nordwest","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-10T14:00:00Z","tenant":"direct","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-10T15:00:00Z","tenant":"hansa","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-10T16:00:00Z","tenant":"nordwest","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T17:00:00Z","tenant":"direct","text":"What is the status of claim CLM-77536?","intent":"status","deps":"claim:CLM-77536"}
+{"at":"2026-11-10T08:00:00Z","tenant":"hansa","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T09:00:00Z","tenant":"nordwest","text":"What is the status of claim CLM-77279?","intent":"status","deps":"claim:CLM-77279"}
+{"at":"2026-11-10T10:00:00Z","tenant":"direct","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T11:00:00Z","tenant":"hansa","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-10T12:00:00Z","tenant":"nordwest","text":"Where is my claim CLM-77042?","intent":"status","deps":"claim:CLM-77042"}
+{"at":"2026-11-10T13:00:00Z","tenant":"direct","text":"What is the status of claim CLM-77407?","intent":"status","deps":"claim:CLM-77407"}
+{"at":"2026-11-10T14:00:00Z","tenant":"hansa","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-10T15:00:00Z","tenant":"nordwest","text":"Where is my claim CLM-77433?","intent":"status","deps":"claim:CLM-77433"}
+{"at":"2026-11-10T16:00:00Z","tenant":"direct","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T17:00:00Z","tenant":"hansa","text":"What is the status of claim CLM-77001?","intent":"status","deps":"claim:CLM-77001"}
+{"at":"2026-11-10T08:00:00Z","tenant":"nordwest","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-10T09:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-10T10:00:00Z","tenant":"hansa","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T11:00:00Z","tenant":"nordwest","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-10T12:00:00Z","tenant":"direct","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T13:00:00Z","tenant":"hansa","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T14:00:00Z","tenant":"nordwest","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T15:00:00Z","tenant":"direct","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T16:00:00Z","tenant":"hansa","text":"When will CLM-77316 be paid?","intent":"status","deps":"claim:CLM-77316"}
+{"at":"2026-11-10T17:00:00Z","tenant":"nordwest","text":"Where is my claim CLM-77287?","intent":"status","deps":"claim:CLM-77287"}
+{"at":"2026-11-10T08:00:00Z","tenant":"direct","text":"Where is my claim CLM-77583?","intent":"status","deps":"claim:CLM-77583"}
+{"at":"2026-11-10T09:00:00Z","tenant":"hansa","text":"Has my claim CLM-77281 been paid yet?","intent":"status","deps":"claim:CLM-77281"}
+{"at":"2026-11-10T10:00:00Z","tenant":"nordwest","text":"Has my claim CLM-77473 been paid yet?","intent":"status","deps":"claim:CLM-77473"}
+{"at":"2026-11-10T11:00:00Z","tenant":"direct","text":"What is the status of claim CLM-77593?","intent":"status","deps":"claim:CLM-77593"}
+{"at":"2026-11-10T12:00:00Z","tenant":"hansa","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T13:00:00Z","tenant":"nordwest","text":"Has my claim CLM-77001 been paid yet?","intent":"status","deps":"claim:CLM-77001"}
+{"at":"2026-11-10T14:00:00Z","tenant":"direct","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-10T15:00:00Z","tenant":"hansa","text":"Where is my claim CLM-77094?","intent":"status","deps":"claim:CLM-77094"}
+{"at":"2026-11-10T16:00:00Z","tenant":"nordwest","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T17:00:00Z","tenant":"direct","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T08:00:00Z","tenant":"hansa","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T09:00:00Z","tenant":"nordwest","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T10:00:00Z","tenant":"direct","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-10T11:00:00Z","tenant":"hansa","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-10T12:00:00Z","tenant":"nordwest","text":"When will CLM-77419 be paid?","intent":"status","deps":"claim:CLM-77419"}
+{"at":"2026-11-10T13:00:00Z","tenant":"direct","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T14:00:00Z","tenant":"hansa","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-10T15:00:00Z","tenant":"nordwest","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-10T16:00:00Z","tenant":"direct","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-10T17:00:00Z","tenant":"hansa","text":"What is the status of claim CLM-77561?","intent":"status","deps":"claim:CLM-77561"}
+{"at":"2026-11-11T08:00:00Z","tenant":"nordwest","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-11T09:00:00Z","tenant":"direct","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T10:00:00Z","tenant":"hansa","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T11:00:00Z","tenant":"nordwest","text":"What is the status of claim CLM-77042?","intent":"status","deps":"claim:CLM-77042"}
+{"at":"2026-11-11T12:00:00Z","tenant":"direct","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-11T13:00:00Z","tenant":"hansa","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T14:00:00Z","tenant":"nordwest","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-11T15:00:00Z","tenant":"direct","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-11T16:00:00Z","tenant":"hansa","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T17:00:00Z","tenant":"nordwest","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T08:00:00Z","tenant":"direct","text":"Where is my claim CLM-77060?","intent":"status","deps":"claim:CLM-77060"}
+{"at":"2026-11-11T09:00:00Z","tenant":"hansa","text":"Where is my claim CLM-77039?","intent":"status","deps":"claim:CLM-77039"}
+{"at":"2026-11-11T10:00:00Z","tenant":"nordwest","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-11T11:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T12:00:00Z","tenant":"hansa","text":"When will CLM-77387 be paid?","intent":"status","deps":"claim:CLM-77387"}
+{"at":"2026-11-11T13:00:00Z","tenant":"nordwest","text":"Where is my claim CLM-77246?","intent":"status","deps":"claim:CLM-77246"}
+{"at":"2026-11-11T14:00:00Z","tenant":"direct","text":"Has my claim CLM-77177 been paid yet?","intent":"status","deps":"claim:CLM-77177"}
+{"at":"2026-11-11T15:00:00Z","tenant":"hansa","text":"Where is my claim CLM-77441?","intent":"status","deps":"claim:CLM-77441"}
+{"at":"2026-11-11T16:00:00Z","tenant":"nordwest","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-11T17:00:00Z","tenant":"direct","text":"What is the status of claim CLM-77240?","intent":"status","deps":"claim:CLM-77240"}
+{"at":"2026-11-11T08:00:00Z","tenant":"hansa","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-11T09:00:00Z","tenant":"nordwest","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T10:00:00Z","tenant":"direct","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T11:00:00Z","tenant":"hansa","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-11T12:00:00Z","tenant":"nordwest","text":"When will CLM-77281 be paid?","intent":"status","deps":"claim:CLM-77281"}
+{"at":"2026-11-11T13:00:00Z","tenant":"direct","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-11T14:00:00Z","tenant":"hansa","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T15:00:00Z","tenant":"nordwest","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T16:00:00Z","tenant":"direct","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-11T17:00:00Z","tenant":"hansa","text":"Where is my claim CLM-77082?","intent":"status","deps":"claim:CLM-77082"}
+{"at":"2026-11-11T08:00:00Z","tenant":"nordwest","text":"Has my claim CLM-77085 been paid yet?","intent":"status","deps":"claim:CLM-77085"}
+{"at":"2026-11-11T09:00:00Z","tenant":"direct","text":"When will CLM-77584 be paid?","intent":"status","deps":"claim:CLM-77584"}
+{"at":"2026-11-11T10:00:00Z","tenant":"hansa","text":"Where is my claim CLM-77286?","intent":"status","deps":"claim:CLM-77286"}
+{"at":"2026-11-11T11:00:00Z","tenant":"nordwest","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T12:00:00Z","tenant":"direct","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T13:00:00Z","tenant":"hansa","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-11T14:00:00Z","tenant":"nordwest","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T15:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T16:00:00Z","tenant":"hansa","text":"What is the status of claim CLM-77329?","intent":"status","deps":"claim:CLM-77329"}
+{"at":"2026-11-11T17:00:00Z","tenant":"nordwest","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T08:00:00Z","tenant":"direct","text":"Where is my claim CLM-77173?","intent":"status","deps":"claim:CLM-77173"}
+{"at":"2026-11-11T09:00:00Z","tenant":"hansa","text":"Has my claim CLM-77077 been paid yet?","intent":"status","deps":"claim:CLM-77077"}
+{"at":"2026-11-11T10:00:00Z","tenant":"nordwest","text":"What is the status of claim CLM-77587?","intent":"status","deps":"claim:CLM-77587"}
+{"at":"2026-11-11T11:00:00Z","tenant":"direct","text":"What is the status of claim CLM-77035?","intent":"status","deps":"claim:CLM-77035"}
+{"at":"2026-11-11T12:00:00Z","tenant":"hansa","text":"Has my claim CLM-77573 been paid yet?","intent":"status","deps":"claim:CLM-77573"}
+{"at":"2026-11-11T13:00:00Z","tenant":"nordwest","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-11T14:00:00Z","tenant":"direct","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T15:00:00Z","tenant":"hansa","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T16:00:00Z","tenant":"nordwest","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-11T17:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T08:00:00Z","tenant":"hansa","text":"Has my claim CLM-77413 been paid yet?","intent":"status","deps":"claim:CLM-77413"}
+{"at":"2026-11-11T09:00:00Z","tenant":"nordwest","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-11T10:00:00Z","tenant":"direct","text":"What is the status of claim CLM-77596?","intent":"status","deps":"claim:CLM-77596"}
+{"at":"2026-11-11T11:00:00Z","tenant":"hansa","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T12:00:00Z","tenant":"nordwest","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T13:00:00Z","tenant":"direct","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-11T14:00:00Z","tenant":"hansa","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T15:00:00Z","tenant":"nordwest","text":"What is the status of claim CLM-77569?","intent":"status","deps":"claim:CLM-77569"}
+{"at":"2026-11-11T16:00:00Z","tenant":"direct","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-11T17:00:00Z","tenant":"hansa","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T08:00:00Z","tenant":"nordwest","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T09:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T10:00:00Z","tenant":"hansa","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-11T11:00:00Z","tenant":"nordwest","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-11T12:00:00Z","tenant":"direct","text":"What is the status of claim CLM-77489?","intent":"status","deps":"claim:CLM-77489"}
+{"at":"2026-11-11T13:00:00Z","tenant":"hansa","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T14:00:00Z","tenant":"nordwest","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T15:00:00Z","tenant":"direct","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-11T16:00:00Z","tenant":"hansa","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-11T17:00:00Z","tenant":"nordwest","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T08:00:00Z","tenant":"direct","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-11T09:00:00Z","tenant":"hansa","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-11T10:00:00Z","tenant":"nordwest","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-11T11:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T12:00:00Z","tenant":"hansa","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-11T13:00:00Z","tenant":"nordwest","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T14:00:00Z","tenant":"direct","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T15:00:00Z","tenant":"hansa","text":"Where is my claim CLM-77184?","intent":"status","deps":"claim:CLM-77184"}
+{"at":"2026-11-11T16:00:00Z","tenant":"nordwest","text":"What is the status of claim CLM-77297?","intent":"status","deps":"claim:CLM-77297"}
+{"at":"2026-11-11T17:00:00Z","tenant":"direct","text":"Has my claim CLM-77273 been paid yet?","intent":"status","deps":"claim:CLM-77273"}
+{"at":"2026-11-11T08:00:00Z","tenant":"hansa","text":"When will CLM-77393 be paid?","intent":"status","deps":"claim:CLM-77393"}
+{"at":"2026-11-11T09:00:00Z","tenant":"nordwest","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-11T10:00:00Z","tenant":"direct","text":"Where is my claim CLM-77003?","intent":"status","deps":"claim:CLM-77003"}
+{"at":"2026-11-11T11:00:00Z","tenant":"hansa","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T12:00:00Z","tenant":"nordwest","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T13:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T14:00:00Z","tenant":"hansa","text":"Where is my claim CLM-77096?","intent":"status","deps":"claim:CLM-77096"}
+{"at":"2026-11-11T15:00:00Z","tenant":"nordwest","text":"When will CLM-77167 be paid?","intent":"status","deps":"claim:CLM-77167"}
+{"at":"2026-11-11T16:00:00Z","tenant":"direct","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T17:00:00Z","tenant":"hansa","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-11T08:00:00Z","tenant":"nordwest","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T09:00:00Z","tenant":"direct","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-11T10:00:00Z","tenant":"hansa","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-11T11:00:00Z","tenant":"nordwest","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-11T12:00:00Z","tenant":"direct","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T13:00:00Z","tenant":"hansa","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T14:00:00Z","tenant":"nordwest","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-11T15:00:00Z","tenant":"direct","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-11T16:00:00Z","tenant":"hansa","text":"Has my claim CLM-77326 been paid yet?","intent":"status","deps":"claim:CLM-77326"}
+{"at":"2026-11-11T17:00:00Z","tenant":"nordwest","text":"What is the status of claim CLM-77583?","intent":"status","deps":"claim:CLM-77583"}
+{"at":"2026-11-12T08:00:00Z","tenant":"direct","text":"Has my claim CLM-77273 been paid yet?","intent":"status","deps":"claim:CLM-77273"}
+{"at":"2026-11-12T09:00:00Z","tenant":"hansa","text":"When will CLM-77348 be paid?","intent":"status","deps":"claim:CLM-77348"}
+{"at":"2026-11-12T10:00:00Z","tenant":"nordwest","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-12T11:00:00Z","tenant":"direct","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-12T12:00:00Z","tenant":"hansa","text":"When will CLM-77274 be paid?","intent":"status","deps":"claim:CLM-77274"}
+{"at":"2026-11-12T13:00:00Z","tenant":"nordwest","text":"When will CLM-77392 be paid?","intent":"status","deps":"claim:CLM-77392"}
+{"at":"2026-11-12T14:00:00Z","tenant":"direct","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-12T15:00:00Z","tenant":"hansa","text":"Has my claim CLM-77018 been paid yet?","intent":"status","deps":"claim:CLM-77018"}
+{"at":"2026-11-12T16:00:00Z","tenant":"nordwest","text":"When will CLM-77100 be paid?","intent":"status","deps":"claim:CLM-77100"}
+{"at":"2026-11-12T17:00:00Z","tenant":"direct","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-12T08:00:00Z","tenant":"hansa","text":"What is the status of claim CLM-77413?","intent":"status","deps":"claim:CLM-77413"}
+{"at":"2026-11-12T09:00:00Z","tenant":"nordwest","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-12T10:00:00Z","tenant":"direct","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T11:00:00Z","tenant":"hansa","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-12T12:00:00Z","tenant":"nordwest","text":"When will CLM-77192 be paid?","intent":"status","deps":"claim:CLM-77192"}
+{"at":"2026-11-12T13:00:00Z","tenant":"direct","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T14:00:00Z","tenant":"hansa","text":"Has my claim CLM-77149 been paid yet?","intent":"status","deps":"claim:CLM-77149"}
+{"at":"2026-11-12T15:00:00Z","tenant":"nordwest","text":"Has my claim CLM-77529 been paid yet?","intent":"status","deps":"claim:CLM-77529"}
+{"at":"2026-11-12T16:00:00Z","tenant":"direct","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T17:00:00Z","tenant":"hansa","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-12T08:00:00Z","tenant":"nordwest","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-12T09:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T10:00:00Z","tenant":"hansa","text":"When will CLM-77339 be paid?","intent":"status","deps":"claim:CLM-77339"}
+{"at":"2026-11-12T11:00:00Z","tenant":"nordwest","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-12T12:00:00Z","tenant":"direct","text":"Has my claim CLM-77160 been paid yet?","intent":"status","deps":"claim:CLM-77160"}
+{"at":"2026-11-12T13:00:00Z","tenant":"hansa","text":"When will CLM-77156 be paid?","intent":"status","deps":"claim:CLM-77156"}
+{"at":"2026-11-12T14:00:00Z","tenant":"nordwest","text":"When will CLM-77362 be paid?","intent":"status","deps":"claim:CLM-77362"}
+{"at":"2026-11-12T15:00:00Z","tenant":"direct","text":"Has my claim CLM-77154 been paid yet?","intent":"status","deps":"claim:CLM-77154"}
+{"at":"2026-11-12T16:00:00Z","tenant":"hansa","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T17:00:00Z","tenant":"nordwest","text":"What is the status of claim CLM-77204?","intent":"status","deps":"claim:CLM-77204"}
+{"at":"2026-11-12T08:00:00Z","tenant":"direct","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T09:00:00Z","tenant":"hansa","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T10:00:00Z","tenant":"nordwest","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T11:00:00Z","tenant":"direct","text":"When will CLM-77475 be paid?","intent":"status","deps":"claim:CLM-77475"}
+{"at":"2026-11-12T12:00:00Z","tenant":"hansa","text":"Where is my claim CLM-77576?","intent":"status","deps":"claim:CLM-77576"}
+{"at":"2026-11-12T13:00:00Z","tenant":"nordwest","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-12T14:00:00Z","tenant":"direct","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-12T15:00:00Z","tenant":"hansa","text":"What is the status of claim CLM-77046?","intent":"status","deps":"claim:CLM-77046"}
+{"at":"2026-11-12T16:00:00Z","tenant":"nordwest","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T17:00:00Z","tenant":"direct","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-12T08:00:00Z","tenant":"hansa","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T09:00:00Z","tenant":"nordwest","text":"Where is my claim CLM-77242?","intent":"status","deps":"claim:CLM-77242"}
+{"at":"2026-11-12T10:00:00Z","tenant":"direct","text":"What is the status of claim CLM-77121?","intent":"status","deps":"claim:CLM-77121"}
+{"at":"2026-11-12T11:00:00Z","tenant":"hansa","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T12:00:00Z","tenant":"nordwest","text":"Has my claim CLM-77437 been paid yet?","intent":"status","deps":"claim:CLM-77437"}
+{"at":"2026-11-12T13:00:00Z","tenant":"direct","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-12T14:00:00Z","tenant":"hansa","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-12T15:00:00Z","tenant":"nordwest","text":"Has my claim CLM-77236 been paid yet?","intent":"status","deps":"claim:CLM-77236"}
+{"at":"2026-11-12T16:00:00Z","tenant":"direct","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-12T17:00:00Z","tenant":"hansa","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T08:00:00Z","tenant":"nordwest","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-12T09:00:00Z","tenant":"direct","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T10:00:00Z","tenant":"hansa","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T11:00:00Z","tenant":"nordwest","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T12:00:00Z","tenant":"direct","text":"Where is my claim CLM-77242?","intent":"status","deps":"claim:CLM-77242"}
+{"at":"2026-11-12T13:00:00Z","tenant":"hansa","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T14:00:00Z","tenant":"nordwest","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-12T15:00:00Z","tenant":"direct","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T16:00:00Z","tenant":"hansa","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T17:00:00Z","tenant":"nordwest","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T08:00:00Z","tenant":"direct","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T09:00:00Z","tenant":"hansa","text":"What is the status of claim CLM-77496?","intent":"status","deps":"claim:CLM-77496"}
+{"at":"2026-11-12T10:00:00Z","tenant":"nordwest","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-12T11:00:00Z","tenant":"direct","text":"What is the status of claim CLM-77551?","intent":"status","deps":"claim:CLM-77551"}
+{"at":"2026-11-12T12:00:00Z","tenant":"hansa","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-12T13:00:00Z","tenant":"nordwest","text":"Where is my claim CLM-77270?","intent":"status","deps":"claim:CLM-77270"}
+{"at":"2026-11-12T14:00:00Z","tenant":"direct","text":"Has my claim CLM-77424 been paid yet?","intent":"status","deps":"claim:CLM-77424"}
+{"at":"2026-11-12T15:00:00Z","tenant":"hansa","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T16:00:00Z","tenant":"nordwest","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T17:00:00Z","tenant":"direct","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T08:00:00Z","tenant":"hansa","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-12T09:00:00Z","tenant":"nordwest","text":"When will CLM-77113 be paid?","intent":"status","deps":"claim:CLM-77113"}
+{"at":"2026-11-12T10:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T11:00:00Z","tenant":"hansa","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T12:00:00Z","tenant":"nordwest","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T13:00:00Z","tenant":"direct","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T14:00:00Z","tenant":"hansa","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-12T15:00:00Z","tenant":"nordwest","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T16:00:00Z","tenant":"direct","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-12T17:00:00Z","tenant":"hansa","text":"Where is my claim CLM-77321?","intent":"status","deps":"claim:CLM-77321"}
+{"at":"2026-11-12T08:00:00Z","tenant":"nordwest","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T09:00:00Z","tenant":"direct","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T10:00:00Z","tenant":"hansa","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-12T11:00:00Z","tenant":"nordwest","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-12T12:00:00Z","tenant":"direct","text":"Where is my claim CLM-77255?","intent":"status","deps":"claim:CLM-77255"}
+{"at":"2026-11-12T13:00:00Z","tenant":"hansa","text":"Where is my claim CLM-77230?","intent":"status","deps":"claim:CLM-77230"}
+{"at":"2026-11-12T14:00:00Z","tenant":"nordwest","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-12T15:00:00Z","tenant":"direct","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-12T16:00:00Z","tenant":"hansa","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T17:00:00Z","tenant":"nordwest","text":"Has my claim CLM-77135 been paid yet?","intent":"status","deps":"claim:CLM-77135"}
+{"at":"2026-11-12T08:00:00Z","tenant":"direct","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T09:00:00Z","tenant":"hansa","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T10:00:00Z","tenant":"nordwest","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T11:00:00Z","tenant":"direct","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-12T12:00:00Z","tenant":"hansa","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-12T13:00:00Z","tenant":"nordwest","text":"Where is my claim CLM-77511?","intent":"status","deps":"claim:CLM-77511"}
+{"at":"2026-11-12T14:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T15:00:00Z","tenant":"hansa","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-12T16:00:00Z","tenant":"nordwest","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-12T17:00:00Z","tenant":"direct","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-13T08:00:00Z","tenant":"hansa","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T09:00:00Z","tenant":"nordwest","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-13T10:00:00Z","tenant":"direct","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T11:00:00Z","tenant":"hansa","text":"Where is my claim CLM-77024?","intent":"status","deps":"claim:CLM-77024"}
+{"at":"2026-11-13T12:00:00Z","tenant":"nordwest","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T13:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T14:00:00Z","tenant":"hansa","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T15:00:00Z","tenant":"nordwest","text":"When will CLM-77012 be paid?","intent":"status","deps":"claim:CLM-77012"}
+{"at":"2026-11-13T16:00:00Z","tenant":"direct","text":"Where is my claim CLM-77536?","intent":"status","deps":"claim:CLM-77536"}
+{"at":"2026-11-13T17:00:00Z","tenant":"hansa","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T08:00:00Z","tenant":"nordwest","text":"Has my claim CLM-77008 been paid yet?","intent":"status","deps":"claim:CLM-77008"}
+{"at":"2026-11-13T09:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T10:00:00Z","tenant":"hansa","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-13T11:00:00Z","tenant":"nordwest","text":"Where is my claim CLM-77515?","intent":"status","deps":"claim:CLM-77515"}
+{"at":"2026-11-13T12:00:00Z","tenant":"direct","text":"When will CLM-77547 be paid?","intent":"status","deps":"claim:CLM-77547"}
+{"at":"2026-11-13T13:00:00Z","tenant":"hansa","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-13T14:00:00Z","tenant":"nordwest","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T15:00:00Z","tenant":"direct","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-13T16:00:00Z","tenant":"hansa","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T17:00:00Z","tenant":"nordwest","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T08:00:00Z","tenant":"direct","text":"What is the status of claim CLM-77468?","intent":"status","deps":"claim:CLM-77468"}
+{"at":"2026-11-13T09:00:00Z","tenant":"hansa","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T10:00:00Z","tenant":"nordwest","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-13T11:00:00Z","tenant":"direct","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T12:00:00Z","tenant":"hansa","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-13T13:00:00Z","tenant":"nordwest","text":"When will CLM-77230 be paid?","intent":"status","deps":"claim:CLM-77230"}
+{"at":"2026-11-13T14:00:00Z","tenant":"direct","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-13T15:00:00Z","tenant":"hansa","text":"When will CLM-77266 be paid?","intent":"status","deps":"claim:CLM-77266"}
+{"at":"2026-11-13T16:00:00Z","tenant":"nordwest","text":"Where is my claim CLM-77126?","intent":"status","deps":"claim:CLM-77126"}
+{"at":"2026-11-13T17:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T08:00:00Z","tenant":"hansa","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-13T09:00:00Z","tenant":"nordwest","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T10:00:00Z","tenant":"direct","text":"When will CLM-77178 be paid?","intent":"status","deps":"claim:CLM-77178"}
+{"at":"2026-11-13T11:00:00Z","tenant":"hansa","text":"What is the status of claim CLM-77484?","intent":"status","deps":"claim:CLM-77484"}
+{"at":"2026-11-13T12:00:00Z","tenant":"nordwest","text":"When will CLM-77522 be paid?","intent":"status","deps":"claim:CLM-77522"}
+{"at":"2026-11-13T13:00:00Z","tenant":"direct","text":"When will CLM-77122 be paid?","intent":"status","deps":"claim:CLM-77122"}
+{"at":"2026-11-13T14:00:00Z","tenant":"hansa","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T15:00:00Z","tenant":"nordwest","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T16:00:00Z","tenant":"direct","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-13T17:00:00Z","tenant":"hansa","text":"Where is my claim CLM-77283?","intent":"status","deps":"claim:CLM-77283"}
+{"at":"2026-11-13T08:00:00Z","tenant":"nordwest","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T09:00:00Z","tenant":"direct","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T10:00:00Z","tenant":"hansa","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-13T11:00:00Z","tenant":"nordwest","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T12:00:00Z","tenant":"direct","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T13:00:00Z","tenant":"hansa","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T14:00:00Z","tenant":"nordwest","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T15:00:00Z","tenant":"direct","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T16:00:00Z","tenant":"hansa","text":"Has my claim CLM-77091 been paid yet?","intent":"status","deps":"claim:CLM-77091"}
+{"at":"2026-11-13T17:00:00Z","tenant":"nordwest","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-13T08:00:00Z","tenant":"direct","text":"Which documents do I need for a glass claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-13T09:00:00Z","tenant":"hansa","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-13T10:00:00Z","tenant":"nordwest","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T11:00:00Z","tenant":"direct","text":"What is the status of claim CLM-77520?","intent":"status","deps":"claim:CLM-77520"}
+{"at":"2026-11-13T12:00:00Z","tenant":"hansa","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T13:00:00Z","tenant":"nordwest","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-13T14:00:00Z","tenant":"direct","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-13T15:00:00Z","tenant":"hansa","text":"When will CLM-77149 be paid?","intent":"status","deps":"claim:CLM-77149"}
+{"at":"2026-11-13T16:00:00Z","tenant":"nordwest","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-13T17:00:00Z","tenant":"direct","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-13T08:00:00Z","tenant":"hansa","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T09:00:00Z","tenant":"nordwest","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-13T10:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T11:00:00Z","tenant":"hansa","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-13T12:00:00Z","tenant":"nordwest","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T13:00:00Z","tenant":"direct","text":"Has my claim CLM-77548 been paid yet?","intent":"status","deps":"claim:CLM-77548"}
+{"at":"2026-11-13T14:00:00Z","tenant":"hansa","text":"When will CLM-77348 be paid?","intent":"status","deps":"claim:CLM-77348"}
+{"at":"2026-11-13T15:00:00Z","tenant":"nordwest","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T16:00:00Z","tenant":"direct","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T17:00:00Z","tenant":"hansa","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T08:00:00Z","tenant":"nordwest","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-13T09:00:00Z","tenant":"direct","text":"How high is my excess?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T10:00:00Z","tenant":"hansa","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T11:00:00Z","tenant":"nordwest","text":"Has my claim CLM-77158 been paid yet?","intent":"status","deps":"claim:CLM-77158"}
+{"at":"2026-11-13T12:00:00Z","tenant":"direct","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T13:00:00Z","tenant":"hansa","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-13T14:00:00Z","tenant":"nordwest","text":"Has my claim CLM-77584 been paid yet?","intent":"status","deps":"claim:CLM-77584"}
+{"at":"2026-11-13T15:00:00Z","tenant":"direct","text":"Where is my claim CLM-77091?","intent":"status","deps":"claim:CLM-77091"}
+{"at":"2026-11-13T16:00:00Z","tenant":"hansa","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T17:00:00Z","tenant":"nordwest","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T08:00:00Z","tenant":"direct","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T09:00:00Z","tenant":"hansa","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-13T10:00:00Z","tenant":"nordwest","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T11:00:00Z","tenant":"direct","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-13T12:00:00Z","tenant":"hansa","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-13T13:00:00Z","tenant":"nordwest","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-13T14:00:00Z","tenant":"direct","text":"When will CLM-77051 be paid?","intent":"status","deps":"claim:CLM-77051"}
+{"at":"2026-11-13T15:00:00Z","tenant":"hansa","text":"What do I have to send for a windscreen claim?","intent":"docs-glass","deps":"faq"}
+{"at":"2026-11-13T16:00:00Z","tenant":"nordwest","text":"Can I choose my own repair shop?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-13T17:00:00Z","tenant":"direct","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T08:00:00Z","tenant":"hansa","text":"Where is my claim CLM-77343?","intent":"status","deps":"claim:CLM-77343"}
+{"at":"2026-11-13T09:00:00Z","tenant":"nordwest","text":"What is my deductible?","intent":"deductible","deps":"faq"}
+{"at":"2026-11-13T10:00:00Z","tenant":"direct","text":"What is the status of claim CLM-77356?","intent":"status","deps":"claim:CLM-77356"}
+{"at":"2026-11-13T11:00:00Z","tenant":"hansa","text":"Where is my claim CLM-77121?","intent":"status","deps":"claim:CLM-77121"}
+{"at":"2026-11-13T12:00:00Z","tenant":"nordwest","text":"Do I have to use your garage?","intent":"repair-shop","deps":"faq"}
+{"at":"2026-11-13T13:00:00Z","tenant":"direct","text":"Is storm damage to my roof covered?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T14:00:00Z","tenant":"hansa","text":"Does my policy cover roof damage from a storm?","intent":"cov-storm-VM-3310","deps":"wording:VM-3310"}
+{"at":"2026-11-13T15:00:00Z","tenant":"nordwest","text":"Where is my claim CLM-77515?","intent":"status","deps":"claim:CLM-77515"}
+{"at":"2026-11-13T16:00:00Z","tenant":"direct","text":"When will CLM-77508 be paid?","intent":"status","deps":"claim:CLM-77508"}
+{"at":"2026-11-13T17:00:00Z","tenant":"hansa","text":"What is my deductible?","intent":"deductible","deps":"faq"}

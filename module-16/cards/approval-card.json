@@ -1,0 +1,95 @@
+{
+  "type": "AdaptiveCard",
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "Approval needed: ${action} on ${claim}",
+      "weight": "Bolder",
+      "size": "Medium",
+      "wrap": true
+    },
+    {
+      "type": "FactSet",
+      "facts": [
+        {
+          "title": "Amount",
+          "value": "EUR ${amount}"
+        },
+        {
+          "title": "Reason for review",
+          "value": "${reason}"
+        },
+        {
+          "title": "Agent confidence",
+          "value": "${confidence}"
+        },
+        {
+          "title": "Respond by",
+          "value": "${due}"
+        },
+        {
+          "title": "Trace",
+          "value": "${trace_id}"
+        }
+      ]
+    },
+    {
+      "type": "TextBlock",
+      "text": "${summary}",
+      "wrap": true
+    },
+    {
+      "type": "Input.ChoiceSet",
+      "id": "reason_code",
+      "label": "If you reject, why?",
+      "choices": [
+        {
+          "title": "Wrong policy interpretation",
+          "value": "policy_interpretation"
+        },
+        {
+          "title": "Wrong amount",
+          "value": "amount"
+        },
+        {
+          "title": "Missing evidence",
+          "value": "evidence"
+        },
+        {
+          "title": "Customer tier or broker mismatch",
+          "value": "tier_mismatch"
+        },
+        {
+          "title": "Other",
+          "value": "other"
+        }
+      ]
+    },
+    {
+      "type": "Input.Text",
+      "id": "comment",
+      "label": "Comment",
+      "isMultiline": true
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Approve",
+      "data": {
+        "decision": "approve",
+        "approval_id": "${approval_id}"
+      }
+    },
+    {
+      "type": "Action.Submit",
+      "title": "Reject",
+      "data": {
+        "decision": "reject",
+        "approval_id": "${approval_id}"
+      }
+    }
+  ]
+}

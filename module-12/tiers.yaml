@@ -1,0 +1,10 @@
+# Part 3: tenant tiers and deployment pools.
+tiers:
+  premium: {tokens_per_hour: 2000000, requests_per_minute: 600}
+  standard: {tokens_per_hour: 800000, requests_per_minute: 240}
+  developer: {tokens_per_hour: 100000, requests_per_minute: 30}
+tenants: {hansa: premium, nordwest: standard, direct: premium, partner-sandbox: developer}
+pools:
+  interactive: {deployment: gpt-5.4-mini-prod, tokens_per_minute: 120000}
+  batch: {deployment: gpt-5.4-mini-batch, tokens_per_minute: 60000}
+  internal: {deployment: gpt-5.4-mini-int, tokens_per_minute: 20000}

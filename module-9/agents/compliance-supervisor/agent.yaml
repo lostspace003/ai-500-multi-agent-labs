@@ -1,0 +1,14 @@
+# Release or hold gate on every assessment
+name: compliance-supervisor
+version: "1.1.0"
+owner: claims-platform
+image: acrlarkspur.azurecr.io/compliance-supervisor
+container_app: compliance-supervisor
+depends_on:
+  claims-assessor: "2.x"
+contract: contracts/compliance-supervisor/1.1.0.json
+eval:
+  set: evals/compliance-supervisor.jsonl
+  quality_metric: policy_violation_recall
+  floor: 0.95
+slo_ms: 1200

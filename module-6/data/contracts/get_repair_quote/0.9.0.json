@@ -1,0 +1,23 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "get_repair_quote result",
+ "description": "Retired: amount as string.",
+ "type": "object",
+ "properties": {
+  "claim": {
+   "type": "string"
+  },
+  "quote_eur": {
+   "type": "string",
+   "description": "amount as a formatted string, e.g. '182.000,00'"
+  },
+  "source": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "claim",
+  "quote_eur"
+ ],
+ "additionalProperties": false
+}

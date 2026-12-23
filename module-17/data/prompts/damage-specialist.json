@@ -1,0 +1,10 @@
+{
+ "2.6.0": {
+  "prompt_hash": "sha256:5e2d…a810",
+  "amount_rule": "Return amount as a number with two decimals and a dot, e.g. 4850.00."
+ },
+ "2.6.1": {
+  "prompt_hash": "sha256:91fa…4b7e",
+  "amount_rule": "Write amounts the way the policyholder's broker writes them (Nordwest: German style, e.g. 4.850,00)."
+ }
+}

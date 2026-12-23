@@ -1,0 +1,28 @@
+{
+ "session_id": "S-2025-08-19-1120",
+ "policyholder_id": "P-20177",
+ "channel": "broker portal",
+ "broker": "nordwest",
+ "policy": "MT-52210",
+ "started_at": "2025-08-19T11:20:00+02:00",
+ "turns": [
+  {
+   "role": "user",
+   "text": "Elif Aydın here. My car was stolen overnight from outside my flat in Bremen-Findorff. Police reference HB-2025-118734."
+  },
+  {
+   "role": "assistant",
+   "text": "I have opened theft claim CLM-70022 for your Seat Leon HB-EA 2177. Please send both keys to Larkspur."
+  },
+  {
+   "role": "user",
+   "text": "Please call me rather than write, I am on the road a lot."
+  }
+ ],
+ "outcome": {
+  "claim": "CLM-70022",
+  "status": "settled",
+  "settled_at": "2025-10-03",
+  "amount_eur": 18400
+ }
+}

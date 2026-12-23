@@ -1,0 +1,21 @@
+<!-- Part 6: API Management inbound policy on the claims-summarizer API during its transition. -->
+<policies>
+  <inbound>
+    <base />
+    <choose>
+      <when condition="@(context.Request.Headers.GetValueOrDefault(&quot;X-Pinned-Version&quot;, &quot;&quot;) == &quot;&quot; || DateTime.UtcNow &gt; DateTime.Parse(&quot;2026-12-31T23:59:59Z&quot;))">
+        <return-response>
+          <set-status code="410" reason="Gone" />
+          <set-header name="Link" exists-action="override"><value>&lt;https://api.larkspur-mutual.example/claims-assessor/v2/summaries&gt;; rel="successor-version"</value></set-header>
+          <set-body>{"error":"claims-summarizer is retired; use claims-assessor /v2/summaries"}</set-body>
+        </return-response>
+      </when>
+    </choose>
+  </inbound>
+  <outbound>
+    <base />
+    <set-header name="Deprecation" exists-action="override"><value>@("@" + new DateTimeOffset(2026, 11, 1, 0, 0, 0, TimeSpan.Zero).ToUnixTimeSeconds())</value></set-header>
+    <set-header name="Sunset" exists-action="override"><value>Thu, 31 Dec 2026 23:59:59 GMT</value></set-header>
+    <set-header name="Link" exists-action="override"><value>&lt;https://api.larkspur-mutual.example/claims-assessor/v2/summaries&gt;; rel="successor-version"</value></set-header>
+  </outbound>
+</policies>

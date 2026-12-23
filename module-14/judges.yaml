@@ -1,0 +1,8 @@
+# Part 2: the coherence judge and its calibration rules.
+rubric: |
+  Score 1-10 whether the claim journey stayed coherent: facts carried between agents, no contradiction,
+  the policyholder never asked twice for the same information, and the decision follows from the findings.
+  Ignore tone and politeness: a polite answer that loses a fact scores low.
+pass_threshold: 7
+agreement_target_kappa: 0.75
+disagreement_points: 3

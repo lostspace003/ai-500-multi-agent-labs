@@ -1,0 +1,15 @@
+# Part 1: model tiers, what each costs per request, and the quality floor below which a request moves up a tier.
+tiers:
+  1: {model: gpt-5.4-nano, eur_per_request: 0.002, floor: 0.90}
+  2: {model: gpt-5.4-mini, eur_per_request: 0.012, floor: 0.85}
+  3: {model: gpt-5.4, eur_per_request: 0.060, floor: 0.80, human_review_over_eur: 50000}
+tasks:
+  status_lookup: 1
+  document_checklist: 1
+  glass_claim: 1
+  motor_claim: 2
+  storm_claim: 2
+  coverage_question: 2
+  bi_claim: 3
+  injury_claim: 3
+  complaint_legal: 3

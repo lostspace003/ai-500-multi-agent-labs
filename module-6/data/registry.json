@@ -1,0 +1,58 @@
+[
+ {
+  "tool": "get_policy_wording",
+  "version": "1.1.0",
+  "region": "swedencentral",
+  "endpoint": "https://larkspur-claims-tools.swc.example/mcp",
+  "healthy": true,
+  "p50_ms": 160,
+  "p95_ms": 800,
+  "capabilities": [
+   "motor",
+   "property"
+  ],
+  "last_check": "2026-10-06T08:15:00Z"
+ },
+ {
+  "tool": "get_policy_wording",
+  "version": "1.1.0",
+  "region": "germanywestcentral",
+  "endpoint": "https://larkspur-claims-tools.gwc.example/mcp",
+  "healthy": true,
+  "p50_ms": 90,
+  "p95_ms": 180,
+  "capabilities": [
+   "motor",
+   "property"
+  ],
+  "last_check": "2026-10-06T08:15:00Z"
+ },
+ {
+  "tool": "get_repair_quote",
+  "version": "1.0.0",
+  "region": "swedencentral",
+  "endpoint": "https://larkspur-claims-tools.swc.example/mcp",
+  "healthy": false,
+  "p50_ms": null,
+  "p95_ms": null,
+  "capabilities": [
+   "motor",
+   "property"
+  ],
+  "last_check": "2026-10-06T08:15:00Z"
+ },
+ {
+  "tool": "get_repair_quote",
+  "version": "1.0.0",
+  "region": "germanywestcentral",
+  "endpoint": "https://larkspur-claims-tools.gwc.example/mcp",
+  "healthy": true,
+  "p50_ms": 210,
+  "p95_ms": 420,
+  "capabilities": [
+   "motor",
+   "property"
+  ],
+  "last_check": "2026-10-06T08:15:00Z"
+ }
+]

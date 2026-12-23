@@ -1,0 +1,7 @@
+# Part 3: severity levels and the alert windows.
+baseline_completion: 0.91
+levels:
+  P1: {when: "payout_success == 0 or claim_completion < 0.45", page: "on-call + incident commander", update_every_min: 15}
+  P2: {when: "claim completion 10-50% below baseline", page: "on-call", update_every_min: 30}
+  P3: {when: "one agent below its limit, or p95 latency 3x normal", page: "agent owner, working hours", update_every_min: 240}
+window_minutes: {before: 60, after: 10}

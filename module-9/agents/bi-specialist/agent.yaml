@@ -1,0 +1,14 @@
+# Business-interruption figures per repair scenario
+name: bi-specialist
+version: "1.2.0"
+owner: claims-specialists
+image: acrlarkspur.azurecr.io/bi-specialist
+container_app: bi-specialist
+depends_on:
+  claims-tools: "1.x"
+contract: contracts/bi-specialist/1.2.0.json
+eval:
+  set: evals/bi-specialist.jsonl
+  quality_metric: bi_figure_accuracy
+  floor: 0.85
+slo_ms: 900

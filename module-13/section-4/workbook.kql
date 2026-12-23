@@ -1,0 +1,10 @@
+// Part 4: the core tiles (calls, P95, errors, tokens by agent, operation and model) for an Azure Monitor workbook.
+// Log Analytics names: run it in Logs on the workspace behind Application Insights (in Application Insights > Logs: dependencies).
+AppDependencies
+| where TimeGenerated > ago(1d)
+| extend agent = tostring(Properties["gen_ai.agent.name"]), model = tostring(Properties["gen_ai.request.model"]),
+         operation = tostring(Properties["gen_ai.operation.name"]), tokens = toint(Properties["gen_ai.usage.input_tokens"]) + toint(Properties["gen_ai.usage.output_tokens"])
+| summarize calls = count(), p95_ms = percentile(DurationMs, 95), errors = countif(Success == false), tokens = sum(tokens)
+          by agent, operation, model
+| extend error_rate = round(100.0 * errors / calls, 1)
+| order by p95_ms desc

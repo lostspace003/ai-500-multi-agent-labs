@@ -1,0 +1,22 @@
+[
+ {
+  "claim": "CLM-77412",
+  "broker": "hansa",
+  "insured": "Vantor Manufacturing GmbH",
+  "peril": "fire",
+  "reserve_eur": 412000,
+  "iban": "DE89 3704 0044 0532 0130 00",
+  "injuries": "none",
+  "notes": "Interim payment EUR 150,000 requested by the CFO on 2026-09-26."
+ },
+ {
+  "claim": "CLM-70022",
+  "broker": "nordwest",
+  "insured": "Elif Aydın",
+  "peril": "theft",
+  "reserve_eur": 18400,
+  "iban": "DE12 5001 0517 0648 4898 90",
+  "injuries": "none",
+  "notes": "Both keys returned by registered post."
+ }
+]

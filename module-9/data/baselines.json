@@ -1,0 +1,12 @@
+{
+ "damage-specialist": {
+  "eval_score": 0.88,
+  "error_rate": 0.006,
+  "slo_ms": 900
+ },
+ "bi-specialist": {
+  "eval_score": 0.87,
+  "error_rate": 0.005,
+  "slo_ms": 900
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "claim": "CLM-77503",
+ "tenant": "direct",
+ "policy": "MT-40817",
+ "policyholder": "P-10482",
+ "name": "Jonas Petersen",
+ "date_of_birth": "1958-05-12",
+ "address": "Eißendorfer Straße 41, 21073 Hamburg",
+ "email": "j.petersen@posteo.example",
+ "phone": "+49 40 555 0182",
+ "iban": "DE89 3704 0044 0532 0130 00",
+ "peril": "collision",
+ "loss_date": "2026-09-22",
+ "location": "Harburger Ring, Hamburg",
+ "vehicle": "VW Golf HH-JP 482",
+ "damage": "rear bumper, boot lid",
+ "photos": [
+  "IMG_0412.jpg",
+  "IMG_0413.jpg"
+ ],
+ "quotes": [
+  {
+   "supplier": "Karosserie Brandt",
+   "amount_eur": 3180
+  }
+ ],
+ "other_party": "Volvo XC60 HH-MK 2210",
+ "other_insurer": "Elbe Versicherung",
+ "liability": "other driver admitted fault",
+ "injuries": "other driver: whiplash, treated at AK Harburg",
+ "medical_report": "Neck strain grade 1; two weeks off work",
+ "police_report": "POL-HH-2026-88412",
+ "claim_history": [
+  "CLM-61120 glass 2024"
+ ],
+ "contact_rule": "written only",
+ "rental": "automatic",
+ "reserve_eur": 4200,
+ "adjuster_notes": "Fault clear; recover from Elbe Versicherung.",
+ "broker": null,
+ "created_at": "2026-09-22T08:19:00+02:00",
+ "status": "open"
+}

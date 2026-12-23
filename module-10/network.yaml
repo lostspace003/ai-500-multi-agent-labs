@@ -1,0 +1,27 @@
+# Allowed paths: the Module 9 dependency graph plus the stores behind the tool server. Everything else is denied.
+agents: [claims-intake, claims-assessor, compliance-supervisor, coverage-specialist, damage-specialist, bi-specialist, fraud-specialist, claims-tools]
+stores: [cosmos-claims, cosmos-policyholders, key-vault, foundry]
+port: {cosmos-claims: 443, cosmos-policyholders: 443, key-vault: 443, foundry: 443}
+paths:
+  - {from: internet, to: claims-intake}
+  - {from: claims-intake, to: claims-assessor}
+  - {from: claims-assessor, to: coverage-specialist}
+  - {from: claims-assessor, to: damage-specialist}
+  - {from: claims-assessor, to: bi-specialist}
+  - {from: claims-assessor, to: fraud-specialist}
+  - {from: claims-assessor, to: compliance-supervisor}
+  - {from: claims-assessor, to: cosmos-claims}
+  - {from: compliance-supervisor, to: cosmos-claims}
+  - {from: coverage-specialist, to: claims-tools}
+  - {from: damage-specialist, to: claims-tools}
+  - {from: bi-specialist, to: claims-tools}
+  - {from: fraud-specialist, to: claims-tools}
+  - {from: claims-tools, to: cosmos-policyholders}
+  - {from: claims-tools, to: key-vault}
+  - {from: coverage-specialist, to: foundry}
+  - {from: damage-specialist, to: foundry}
+  - {from: bi-specialist, to: foundry}
+  - {from: fraud-specialist, to: foundry}
+  - {from: claims-assessor, to: foundry}
+  - {from: compliance-supervisor, to: foundry}
+  - {from: claims-intake, to: foundry}

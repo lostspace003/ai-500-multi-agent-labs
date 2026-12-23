@@ -1,0 +1,7 @@
+# Part 2: model versions in use and their retirement dates (from the Foundry model lifecycle page).
+models:
+  gpt-4o: {version: "2024-11-20", retirement: "2027-04-14"}
+  gpt-5.4: {version: "2026-03-05", retirement: "2027-09-02"}
+  gpt-5.4-mini: {version: "2026-03-17", retirement: "2027-09-21"}
+customer_facing: [claims-intake, claims-assessor, compliance-supervisor]
+migration_steps: {90: "migration branch, eval on the new model", 60: "canary in staging and production", 30: "100% on the new model, old deployment removed"}

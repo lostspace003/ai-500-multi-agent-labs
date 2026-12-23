@@ -1,0 +1,10 @@
+FEUERWEHR HAMBURG · EINSATZBERICHT / INCIDENT REPORT · EXPORT
+Incident: F-2026-10412   Station: F 25 Billstedt   Exported: 2026-10-03 09:14
+------------------------------------------------------------------------
+ALARM            2026-10-02 03:52, automatic sprinkler alarm, Vantor Manufacturing, Billbrook
+ON SITE          04:04; fire in a curing oven and conveyor section, building 3
+EXTINGUISHED     04:25; sprinkler system operated correctly
+PROBABLE CAUSE   electrical fault in the burner controller; no indication of arson; no accelerants found
+DAMAGE           oven, conveyor section, control cabinet; smoke and water in the roof space above line 2
+------------------------------------------------------------------------
+Report released to the insurer on request of Vantor Manufacturing GmbH. Plain-text export, 1 page.

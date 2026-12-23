@@ -1,0 +1,21 @@
+name: tool-compat
+on:
+  pull_request:
+    paths:
+      - "labs/module-06/section-1/**"
+      - "labs/module-06/data/contracts/**"
+jobs:
+  compat:
+    runs-on: ubuntu-latest
+    continue-on-error: ${{ matrix.offered == '2.0.0' }}   # 2.0.0 is the preview, expected to break
+    strategy:
+      fail-fast: false
+      matrix:
+        offered: ["1.1.0", "2.0.0"]           # the version the server ships, and the preview
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r labs/module-06/requirements.txt
+      - run: python labs/module-06/tests/compat_test.py ${{ matrix.offered }}

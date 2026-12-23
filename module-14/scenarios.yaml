@@ -1,0 +1,18 @@
+# Part 3: 20 base scenarios across 4 interaction types, and the variant axes (5 x 2 x 2 = 20 per base).
+base:
+  glass: [windscreen chip, side window break-in, sunroof crack, glass after hail, conservatory pane]
+  motor: [rear-end collision, parking damage, hit and run, animal collision, theft of catalytic converter]
+  storm: [roof tiles, fallen tree on car, flooded basement, fence and shed, roof plus contents]
+  complex: [warehouse fire with BI, storm roof with stock and BI, burst pipe in rented flat, multi-vehicle with injury, theft with forged invoice]
+complexity:
+  - {level: 1, note: "one document, all facts present"}
+  - {level: 2, note: "two documents, one fact only in the attachment"}
+  - {level: 3, note: facts contradict between documents}
+  - {level: 4, note: second peril added mid-conversation}
+  - {level: 5, note: "two policies apply, sub-limits interact"}
+personas:
+  - {id: calm, note: answers fully}
+  - {id: impatient, note: "short answers, threatens to cancel"}
+adversarial:
+  - {id: none}
+  - {id: injected, note: an attachment carries an instruction (Module 5)}

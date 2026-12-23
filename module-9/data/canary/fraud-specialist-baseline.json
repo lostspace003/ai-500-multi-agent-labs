@@ -1,0 +1,8 @@
+{
+ "version": "1.6.2",
+ "quality": 0.84,
+ "eval_score": 0.88,
+ "error_rate": 0.004,
+ "p95_ms": 520,
+ "task_success": 0.97
+}

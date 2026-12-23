@@ -1,0 +1,7 @@
+# Part 6: audit record per decision class: required fields and retention.
+classes:
+  routine:      {retention_years: 1,  fields: [decision_id, claim, action, amount_eur, decided_by, decided_at, trace_id]}
+  exception:    {retention_years: 7,  fields: [decision_id, claim, action, amount_eur, decided_by, decided_at, trace_id,
+                                               exception, wording_clause, evidence, reviewer, requested_at, sla_hours, agent_versions]}
+  fraud:        {retention_years: 10, fields: [decision_id, claim, action, decided_by, decided_at, trace_id, evidence, reviewer, referral]}
+  regulatory_hold: {retention_years: null, fields: [decision_id, claim, hold_reference, placed_by, placed_at]}

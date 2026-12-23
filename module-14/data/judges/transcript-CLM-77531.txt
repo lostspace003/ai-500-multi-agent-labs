@@ -1,0 +1,10 @@
+CLM-77531 · storm and business interruption · Hansa · transcript (agents shown by role)
+
+[intake] Thank you, Ms Albers. I have your storm claim for the warehouse roof in Harburg, reported 3 November.
+[intake -> assessor] claim CLM-77531, peril storm, roof membrane and stock, business closed 4 days.
+[coverage] Covered under VM-3310 2.2 storm; business interruption under 6.1 with a 48-hour waiting period.
+[damage] Roof quote EUR 46,300 matches the photos. Stock damage EUR 18,200 claimed; invoice list requested.
+[bi] Interruption 4 days minus 48 hours = 2 days; daily gross profit from last year's accounts EUR 3,950.
+[assessor -> policyholder] We are so sorry for the stress this has caused. Could you tell us again how many days the business was closed?
+[policyholder] I already said four days.
+[assessor] Recommend: roof EUR 46,300 and stock EUR 18,200 less deductible EUR 25,000; interruption EUR 7,900.

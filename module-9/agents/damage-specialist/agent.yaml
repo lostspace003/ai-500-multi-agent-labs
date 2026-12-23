@@ -1,0 +1,14 @@
+# Damage items matched to quotes, repair and replace durations
+name: damage-specialist
+version: "1.3.0"
+owner: claims-specialists
+image: acrlarkspur.azurecr.io/damage-specialist
+container_app: damage-specialist
+depends_on:
+  claims-tools: "1.x"
+contract: contracts/damage-specialist/1.3.0.json
+eval:
+  set: evals/damage-specialist.jsonl
+  quality_metric: repair_duration_accuracy
+  floor: 0.85
+slo_ms: 900

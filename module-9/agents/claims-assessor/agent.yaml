@@ -1,0 +1,17 @@
+# Assessment and reserve range from the four specialists
+name: claims-assessor
+version: "2.4.0"
+owner: claims-platform
+image: acrlarkspur.azurecr.io/claims-assessor
+container_app: claims-assessor
+depends_on:
+  coverage-specialist: "1.x"
+  damage-specialist: "1.x"
+  bi-specialist: "1.x"
+  fraud-specialist: "1.x"
+contract: contracts/claims-assessor/2.4.0.json
+eval:
+  set: evals/claims-assessor.jsonl
+  quality_metric: groundedness
+  floor: 0.85
+slo_ms: 2500
