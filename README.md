@@ -42,8 +42,8 @@ The module video shows every lesson of the lab in order. The topic videos are sh
 
 | Lab | Module video | Topic videos |
 |---|---|---|
-| 1 | [Module 1](https://youtu.be/e9hMdqRfqPE) | [The Production AI Agent Loop: Budgets and Stop Rules](https://youtu.be/eEK1fI_VYMQ)<br>[Foundry Agents v2 and the Responses API Explained](https://youtu.be/CIFT9BgzsSY)<br>[AI Agents That Check Their Own Work: Plan, Critique, Revise](https://youtu.be/eBBpfsfYPv0)<br>[AI Agent Memory and State: Checkpoint, Fork, Resume](https://youtu.be/3d1_NbNxdYg)<br>[Migrate Foundry Agents v1 to v2 Before Retirement](https://youtu.be/hHTf4Itp9eQ) |
-| 2 | [Module 2](https://youtu.be/a71Dxd9xxcA) | [One AI Agent or a Team? Architectures Compared](https://youtu.be/YfKfHo7Pt8c)<br>[Hub-and-Spoke and Hierarchical AI Agent Teams](https://youtu.be/ZWlLDXWsgaw)<br>[Run AI Agents in Parallel, Even When One Is Slow](https://youtu.be/MphUme5yQMw)<br>[When AI Agents Fail: Retry, Circuit Breaker, Dead Letter](https://youtu.be/xd8bT-1Wlw8)<br>[LangGraph, LangChain and Hugging Face on Azure](https://youtu.be/L60wdYo4WIw) |
+| 1 | [Module 1](https://youtu.be/e9hMdqRfqPE) | [Foundry Agents v2 and the Responses API Explained](https://youtu.be/CIFT9BgzsSY)<br>[AI Agents That Check Their Own Work: Plan, Critique, Revise](https://youtu.be/eBBpfsfYPv0)<br>[Migrate Foundry Agents v1 to v2 Before Retirement](https://youtu.be/hHTf4Itp9eQ) |
+| 2 | [Module 2](https://youtu.be/a71Dxd9xxcA) | [Run AI Agents in Parallel, Even When One Is Slow](https://youtu.be/MphUme5yQMw) |
 | 3 | [Module 3](https://youtu.be/NF0xIKMHgGw) | In the module video |
 | 4 | [Module 4](https://youtu.be/JE30HuThFbQ) | In the module video |
 | 5 | [Module 5](https://youtu.be/_boV6LsI_ko) | In the module video |
