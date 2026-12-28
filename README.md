@@ -38,27 +38,27 @@ Everything happens at Larkspur Mutual, an invented insurance company.
 
 ## Which video goes with which lab
 
-The module video shows every lesson of the lab in order. The topic videos are shorter and cover one subject each. [Full course, part 1](https://youtu.be/oOXjUxK20XQ), [part 2](https://youtu.be/CyWsXD0xjOc).
+The module video shows every lesson of the lab in order. [Full course, part 1](https://youtu.be/oOXjUxK20XQ), [part 2](https://youtu.be/CyWsXD0xjOc).
 
-| Lab | Module video | Topic videos |
-|---|---|---|
-| 1 | [Module 1](https://youtu.be/e9hMdqRfqPE) | [Foundry Agents v2 and the Responses API Explained](https://youtu.be/CIFT9BgzsSY)<br>[AI Agents That Check Their Own Work: Plan, Critique, Revise](https://youtu.be/eBBpfsfYPv0)<br>[Migrate Foundry Agents v1 to v2 Before Retirement](https://youtu.be/hHTf4Itp9eQ) |
-| 2 | [Module 2](https://youtu.be/a71Dxd9xxcA) | [Run AI Agents in Parallel, Even When One Is Slow](https://youtu.be/MphUme5yQMw) |
-| 3 | [Module 3](https://youtu.be/NF0xIKMHgGw) | In the module video |
-| 4 | [Module 4](https://youtu.be/JE30HuThFbQ) | In the module video |
-| 5 | [Module 5](https://youtu.be/_boV6LsI_ko) | In the module video |
-| 6 | [Module 6](https://youtu.be/1TYCfEh6hng) | In the module video |
-| 7 | [Module 7](https://youtu.be/lhz5FJYQtE0) | In the module video |
-| 8 | [Module 8](https://youtu.be/GXh75IVqrgM) | In the module video |
-| 9 | [Module 9](https://youtu.be/4ErQDsXhNSM) | In the module video |
-| 10 | [Module 10](https://youtu.be/VTyXNlD0CLs) | In the module video |
-| 11 | [Module 11](https://youtu.be/-ixPq1dw0zI) | In the module video |
-| 12 | [Module 12](https://youtu.be/C4Rte34Z2-Q) | In the module video |
-| 13 | [Module 13](https://youtu.be/SsFBywO1zzE) | In the module video |
-| 14 | [Module 14](https://youtu.be/E4xIe-127GA) | In the module video |
-| 15 | [Module 15](https://youtu.be/Z4Dz3r9K8RA) | In the module video |
-| 16 | [Module 16](https://youtu.be/VldLQaQrvN0) | In the module video |
-| 17 | [Module 17](https://youtu.be/cLIf-xS-Dcw) | In the module video |
+| Lab | Module video |
+|---|---|
+| 1 | [Module 1](https://youtu.be/e9hMdqRfqPE) |
+| 2 | [Module 2](https://youtu.be/a71Dxd9xxcA) |
+| 3 | [Module 3](https://youtu.be/NF0xIKMHgGw) |
+| 4 | [Module 4](https://youtu.be/JE30HuThFbQ) |
+| 5 | [Module 5](https://youtu.be/_boV6LsI_ko) |
+| 6 | [Module 6](https://youtu.be/1TYCfEh6hng) |
+| 7 | [Module 7](https://youtu.be/lhz5FJYQtE0) |
+| 8 | [Module 8](https://youtu.be/GXh75IVqrgM) |
+| 9 | [Module 9](https://youtu.be/4ErQDsXhNSM) |
+| 10 | [Module 10](https://youtu.be/VTyXNlD0CLs) |
+| 11 | [Module 11](https://youtu.be/-ixPq1dw0zI) |
+| 12 | [Module 12](https://youtu.be/C4Rte34Z2-Q) |
+| 13 | [Module 13](https://youtu.be/SsFBywO1zzE) |
+| 14 | [Module 14](https://youtu.be/E4xIe-127GA) |
+| 15 | [Module 15](https://youtu.be/Z4Dz3r9K8RA) |
+| 16 | [Module 16](https://youtu.be/VldLQaQrvN0) |
+| 17 | [Module 17](https://youtu.be/cLIf-xS-Dcw) |
 
 ## Good to know
 
